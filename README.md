@@ -1,0 +1,68 @@
+# Game Hack Menu
+
+Paste-in cheat menus for browser games. No extensions, no installs — run them from Chrome DevTools or from the address bar with `javascript:`.
+
+| Game | Folder | Feature panel |
+|---|---|---|
+| Snow Rider 3D | [`snow-rider-3d/`](snow-rider-3d/) | [`info.html`](snow-rider-3d/info.html) |
+| Geometry Dash Lite | [`geometry-dash-lite/`](geometry-dash-lite/) | [`info.html`](geometry-dash-lite/info.html) |
+
+## Option 1 — Chrome DevTools
+
+1. Open the game using the link in its section below.
+2. Press **F12** (or `Ctrl` + `Shift` + `J`) and open the **Console** tab.
+3. Paste the game's **Console loader** command below and press **Enter**.
+   - You can also paste the whole `cheat-menu.js` file instead.
+   - If Chrome asks before letting you paste, type `allow pasting` in the console first.
+4. The menu loads inside the game. Press **F5** to go back to vanilla.
+
+## Option 2 — Address bar (`javascript:`)
+
+1. Open the game using the link in its section below.
+2. Click the address bar and **type** `javascript:` by hand (Chrome strips it when pasted).
+3. Paste the rest of the **Address bar** command below on the same line and press **Enter**.
+4. The menu loads inside the game. Press **F5** to go back to vanilla.
+
+---
+
+## Snow Rider 3D
+
+Open the playable game frame directly:
+
+<https://html5.gamedistribution.com/rvvASMiM/3b79a8537ebc414fb4f9672a9b8c68c8/index.html>
+
+> Snow Rider 3D runs in a cross-origin frame on `snowrider3d.com`, so the address bar method must be run on the direct link above. If you already clicked Play on `snowrider3d.com`, open DevTools → Console, pick the `html5.gamedistribution.com` frame in the context dropdown, and run the Console loader there.
+
+**DevTools Console**
+
+```js
+fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/snow-rider-3d/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+**Address bar**
+
+```text
+javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/snow-rider-3d/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+## Geometry Dash Lite
+
+1. Open <https://geometrylitepc.net/>.
+2. Click **Consent** if the cookie dialog appears.
+3. Click **Play now** and wait for the game to load.
+
+**DevTools Console**
+
+```js
+fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/geometry-dash-lite/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+**Address bar**
+
+```text
+javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/geometry-dash-lite/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+---
+
+Each game folder holds its `cheat-menu.js` and an `info.html` panel listing its features and notes. To add another game, create a new folder with those two files and add a row to the table above.

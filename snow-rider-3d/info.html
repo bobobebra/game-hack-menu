@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snow Rider 3D — Hack Menu Info</title>
+<style>
+  :root {
+    --bg: #050b16;
+    --panel: rgba(13, 25, 43, .82);
+    --panel-2: rgba(18, 34, 58, .72);
+    --line: rgba(127, 231, 255, .16);
+    --line-strong: rgba(127, 231, 255, .34);
+    --text: #eaf3ff;
+    --muted: #9ab2cf;
+    --cyan: #7fe7ff;
+    --lime: #b6ff5c;
+    --amber: #ffcf5c;
+    --red: #ff9b9b;
+    --radius: 18px;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    --sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 15px;
+    line-height: 1.55;
+    background:
+      radial-gradient(900px 420px at 12% -8%, rgba(60, 142, 255, .32), transparent 60%),
+      radial-gradient(720px 360px at 92% 2%, rgba(127, 231, 255, .13), transparent 60%),
+      radial-gradient(700px 500px at 50% 112%, rgba(182, 255, 92, .08), transparent 65%),
+      var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: .5;
+    background-image:
+      radial-gradient(1.6px 1.6px at 18px 32px, rgba(255,255,255,.7) 50%, transparent 51%),
+      radial-gradient(1.2px 1.2px at 82px 112px, rgba(255,255,255,.5) 50%, transparent 51%),
+      radial-gradient(1.8px 1.8px at 142px 64px, rgba(255,255,255,.55) 50%, transparent 51%),
+      radial-gradient(1.1px 1.1px at 54px 168px, rgba(255,255,255,.35) 50%, transparent 51%);
+    background-size: 190px 190px;
+    z-index: 0;
+  }
+  .wrap {
+    position: relative;
+    z-index: 1;
+    width: min(1080px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: 28px 0 56px;
+  }
+  a { color: var(--cyan); text-underline-offset: 3px; }
+  a:hover { color: #c5f4ff; }
+  code, pre { font-family: var(--mono); }
+  code {
+    color: #d8f5ff;
+    background: rgba(127, 231, 255, .09);
+    border: 1px solid rgba(127, 231, 255, .14);
+    border-radius: 6px;
+    padding: 1px 6px;
+    font-size: .9em;
+    overflow-wrap: anywhere;
+  }
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 26px;
+  }
+  .crumbs { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; color: var(--muted); font-size: 13px; }
+  .crumbs a { color: var(--muted); text-decoration: none; }
+  .crumbs a:hover { color: var(--text); text-decoration: underline; }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 8px 13px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: rgba(255,255,255,.045);
+  }
+  .back:hover { border-color: var(--line-strong); color: var(--cyan); }
+  .hero {
+    display: grid;
+    grid-template-columns: 1.25fr .75fr;
+    gap: 22px;
+    align-items: stretch;
+    margin-bottom: 22px;
+  }
+  .hero-main, .hero-side, .panel {
+    background: linear-gradient(180deg, var(--panel), rgba(8, 16, 29, .88));
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .34), inset 0 1px 0 rgba(255,255,255,.05);
+  }
+  .hero-main { padding: 30px 30px 26px; position: relative; overflow: hidden; }
+  .hero-main::after {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    right: -110px;
+    top: -120px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(127, 231, 255, .22), transparent 68%);
+    pointer-events: none;
+  }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 12px;
+    color: var(--cyan);
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+  }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 12px var(--cyan); }
+  h1 { margin: 0 0 12px; font-size: clamp(30px, 4.4vw, 48px); line-height: 1.04; letter-spacing: -1.2px; }
+  h1 span { display: block; color: var(--cyan); }
+  .lead { margin: 0; max-width: 58ch; color: #c2d6ee; font-size: 16px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #d8ecff;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: rgba(255,255,255,.055);
+    border: 1px solid rgba(255,255,255,.1);
+  }
+  .badge.good { color: var(--lime); border-color: rgba(182, 255, 92, .28); background: rgba(182, 255, 92, .08); }
+  .hero-side { padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; }
+  .side-label { margin: 0 0 6px; color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: 1.3px; text-transform: uppercase; }
+  .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .stat { padding: 12px; border-radius: 12px; background: var(--panel-2); border: 1px solid rgba(255,255,255,.06); }
+  .stat b { display: block; font-size: 18px; color: var(--text); line-height: 1.2; }
+  .stat small { color: var(--muted); font-size: 11.5px; }
+  .side-note { margin: 0; font-size: 12.5px; color: var(--muted); }
+  section { margin-top: 22px; }
+  .section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin: 0 2px 12px; }
+  .section-head h2 { margin: 0; font-size: 21px; letter-spacing: -.3px; }
+  .section-head p { margin: 4px 0 0; color: var(--muted); font-size: 13px; max-width: 70ch; }
+  .panel { padding: 22px; }
+  .run-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .run-box { background: rgba(3, 9, 18, .5); border: 1px solid rgba(255,255,255,.08); border-radius: 14px; padding: 15px; min-width: 0; }
+  .run-box h3 { margin: 0 0 4px; font-size: 14px; }
+  .run-box p { margin: 0 0 10px; color: var(--muted); font-size: 12.5px; }
+  .cmd {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    background: #060d19;
+    border: 1px solid rgba(127, 231, 255, .14);
+    border-radius: 11px;
+    padding: 10px 10px 10px 12px;
+  }
+  .cmd code {
+    flex: 1;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #c7f2ff;
+    font-size: 12px;
+    line-height: 1.5;
+    word-break: break-all;
+    white-space: pre-wrap;
+  }
+  .copy {
+    flex: none;
+    border: 1px solid rgba(127, 231, 255, .22);
+    background: rgba(127, 231, 255, .09);
+    color: #dff6ff;
+    border-radius: 8px;
+    padding: 5px 9px;
+    font: 700 11px/1.2 var(--sans);
+    cursor: pointer;
+  }
+  .copy:hover { background: rgba(127, 231, 255, .18); border-color: rgba(127, 231, 255, .45); }
+  .copy:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+  .copy.done { color: var(--lime); border-color: rgba(182, 255, 92, .4); background: rgba(182, 255, 92, .1); }
+  .run-note {
+    display: flex;
+    gap: 10px;
+    margin-top: 14px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 207, 92, .22);
+    background: rgba(255, 207, 92, .065);
+    color: #ffe6ad;
+    font-size: 13px;
+  }
+  .run-note b { color: #fff3d1; }
+  .direct {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: rgba(127, 231, 255, .055);
+    border: 1px solid rgba(127, 231, 255, .13);
+    font-size: 13px;
+  }
+  .direct span { color: var(--muted); }
+  .direct a { font-family: var(--mono); font-size: 12px; overflow-wrap: anywhere; }
+  .features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
+  .feature {
+    position: relative;
+    padding: 18px 18px 16px;
+    border-radius: 15px;
+    background: linear-gradient(180deg, rgba(18, 34, 58, .74), rgba(9, 18, 32, .74));
+    border: 1px solid rgba(127, 231, 255, .12);
+    overflow: hidden;
+  }
+  .feature.wide { grid-column: 1 / -1; }
+  .feature-top { display: flex; align-items: center; gap: 10px; margin-bottom: 7px; }
+  .ficon {
+    width: 32px;
+    height: 32px;
+    flex: none;
+    display: grid;
+    place-items: center;
+    border-radius: 9px;
+    font-size: 16px;
+    background: rgba(127, 231, 255, .11);
+    border: 1px solid rgba(127, 231, 255, .2);
+  }
+  .feature h3 { margin: 0; font-size: 15.5px; letter-spacing: -.1px; }
+  .feature p { margin: 0 0 9px; color: #b9cee7; font-size: 13.5px; }
+  .feature ul { margin: 0; padding-left: 18px; color: #a9c0dc; font-size: 13px; }
+  .feature li + li { margin-top: 4px; }
+  .tag {
+    display: inline-block;
+    margin-left: 6px;
+    vertical-align: 2px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .7px;
+    text-transform: uppercase;
+    color: var(--lime);
+    border: 1px solid rgba(182, 255, 92, .28);
+    background: rgba(182, 255, 92, .08);
+    padding: 2px 6px;
+    border-radius: 999px;
+  }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .info-card { padding: 18px; border-radius: 15px; background: rgba(255,255,255,.035); border: 1px solid rgba(255,255,255,.075); }
+  .info-card h3 { margin: 0 0 10px; font-size: 14px; display: flex; align-items: center; gap: 8px; }
+  .info-card ul { margin: 0; padding-left: 18px; color: #b9cee7; font-size: 13.5px; }
+  .info-card li + li { margin-top: 7px; }
+  .info-card.warn { border-color: rgba(255, 207, 92, .2); background: rgba(255, 207, 92, .045); }
+  .info-card.warn h3 { color: var(--amber); }
+  .info-card.ok { border-color: rgba(127, 231, 255, .18); }
+  .info-card.ok h3 { color: var(--cyan); }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .link-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text);
+    background: rgba(255,255,255,.055);
+    border: 1px solid rgba(255,255,255,.11);
+    padding: 9px 13px;
+    border-radius: 10px;
+  }
+  .link-btn:hover { border-color: var(--line-strong); color: var(--cyan); }
+  .link-btn.primary { color: #04202b; background: linear-gradient(90deg, #9ceeff, #c8ff7a); border-color: transparent; }
+  .link-btn.primary:hover { color: #021018; filter: brightness(1.07); }
+  footer { margin-top: 28px; color: #7891ae; font-size: 12px; text-align: center; }
+  footer code { font-size: 11px; }
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; }
+    .hero-side { flex-direction: row; flex-wrap: wrap; align-items: center; }
+    .stat-grid { flex: 1; min-width: 220px; }
+    .side-note { flex-basis: 100%; }
+  }
+  @media (max-width: 720px) {
+    .wrap { width: min(100% - 22px, 1080px); padding-top: 18px; }
+    .hero-main { padding: 22px 19px; }
+    .run-grid, .features, .two-col { grid-template-columns: 1fr; }
+    .feature.wide { grid-column: auto; }
+    .panel { padding: 16px; }
+    .run-box { padding: 13px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../README.md">Game Hack Menu</a>
+      <span aria-hidden="true">/</span>
+      <span>snow-rider-3d</span>
+      <span aria-hidden="true">/</span>
+      <span>info</span>
+    </nav>
+    <a class="back" href="../README.md">← All games &amp; run instructions</a>
+  </div>
+
+  <header class="hero">
+    <div class="hero-main">
+      <p class="eyebrow"><span class="dot"></span>Game folder · snow-rider-3d</p>
+      <h1>Snow Rider 3D <span>Hack Menu</span></h1>
+      <p class="lead">A client-side cheat panel for the browser version of Snow Rider 3D. It loads inside the game tab, stays out of your way, and changes only what happens in your own browser.</p>
+      <div class="badges">
+        <span class="badge good">No extension</span>
+        <span class="badge">Chrome DevTools</span>
+        <span class="badge">Address bar <code>javascript:</code></span>
+        <span class="badge">Single-file menu</span>
+      </div>
+    </div>
+    <aside class="hero-side" aria-label="Build summary">
+      <div>
+        <p class="side-label">Build target</p>
+        <div class="stat-grid">
+          <div class="stat"><b>v5.0.6.6</b><small>Snow Rider 3D GD build</small></div>
+          <div class="stat"><b>Unity 6</b><small>6000.4.5f1 · IL2CPP wasm</small></div>
+          <div class="stat"><b>5</b><small>God-mode guards</small></div>
+          <div class="stat"><b>1 file</b><small><code>cheat-menu.js</code></small></div>
+        </div>
+      </div>
+      <p class="side-note">Everything runs locally in the tab. No account, server, or network attack is involved.</p>
+    </aside>
+  </header>
+
+  <section aria-labelledby="run-title">
+    <div class="section-head">
+      <div>
+        <h2 id="run-title">How to run</h2>
+        <p>Snow Rider 3D sits in a cross-origin frame on <code>snowrider3d.com</code>, so run the menu on the playable frame directly.</p>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="direct">
+        <span>Open this game frame first:</span>
+        <a href="https://html5.gamedistribution.com/rvvASMiM/3b79a8537ebc414fb4f9672a9b8c68c8/index.html" target="_blank" rel="noopener">https://html5.gamedistribution.com/rvvASMiM/3b79a8537ebc414fb4f9672a9b8c68c8/index.html</a>
+      </div>
+      <div class="run-grid">
+        <div class="run-box">
+          <h3>Chrome DevTools</h3>
+          <p>Press F12 → Console, paste this, press Enter. You can also paste the full <code>cheat-menu.js</code>.</p>
+          <div class="cmd">
+            <code id="cmd-console">fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/snow-rider-3d/cheat-menu.js').then(r=&gt;r.text()).then(eval)</code>
+            <button class="copy" type="button" data-copy="cmd-console">Copy</button>
+          </div>
+        </div>
+        <div class="run-box">
+          <h3>Address bar</h3>
+          <p>Type <code>javascript:</code> by hand, paste the rest on the same line, press Enter.</p>
+          <div class="cmd">
+            <code id="cmd-url">javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/snow-rider-3d/cheat-menu.js').then(r=&gt;r.text()).then(eval)</code>
+            <button class="copy" type="button" data-copy="cmd-url">Copy</button>
+          </div>
+        </div>
+      </div>
+      <div class="run-note">
+        <span aria-hidden="true">💡</span>
+        <div><b>Already clicked Play on snowrider3d.com?</b> Open DevTools → Console, select the <code>html5.gamedistribution.com</code> frame in the context dropdown, and run the Console command there. The address-bar method needs the direct game link above. Press <b>F5</b> at any time to return to vanilla.</div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="features-title">
+    <div class="section-head">
+      <div>
+        <h2 id="features-title">What the menu does</h2>
+        <p>Every switch works live while you ride. Settings are remembered between reloads.</p>
+      </div>
+    </div>
+    <div class="features">
+      <article class="feature">
+        <div class="feature-top"><span class="ficon" aria-hidden="true">🛡️</span><h3>God Mode (No Death) <span class="tag">On by default</span></h3></div>
+        <p>Blocks every fail dispatch from <code>GameControl.OnEnd</code> and short-circuits the crash triggers at the wasm level, so crashes and bad landings do not end the run.</p>
+        <ul>
+          <li>Covers obstacle crashes, cracked-ice falls, bad flip landings, enemy collisions, and out-of-bounds.</li>
+          <li><b>Auto-rescue:</b> if the sled falls off the course, a 100 ms watchdog uses the game's own reset recovery to put it back upright.</li>
+          <li>Turn it off mid-run and normal crashing returns immediately.</li>
+        </ul>
+      </article>
+
+      <article class="feature">
+        <div class="feature-top"><span class="ficon" aria-hidden="true">⏩</span><h3>Time Warp</h3></div>
+        <p>Change game speed live with the slider or quick chips.</p>
+        <ul>
+          <li>Range: <b>0.25× – 3.00×</b>; chips for 0.5×, 1×, 2×, and 3×.</li>
+          <li>Uses one virtual clock for <code>performance.now()</code> and <code>Date.now()</code>.</li>
+        </ul>
+      </article>
+
+      <article class="feature wide">
+        <div class="feature-top"><span class="ficon" aria-hidden="true">🎁</span><h3>Save Editor</h3></div>
+        <p>One click applies a maxed-out save, with an automatic backup first.</p>
+        <ul>
+          <li><b>Max Gifts + 6 Sleds + Scores</b> — sets Gifts to 9,999,999, top best scores to 999,999 across Normal / Hard / Insane (old and new versions), and pre-unlocks 6 sleigh keys.</li>
+          <li>The other 5 sleighs are affordable with the 9,999,999 gifts in the in-game Sleds shop. Six keys are pre-unlocked because this build rewrites saves whose sleigh-key string is too long.</li>
+          <li>Your original <code>PlayerPrefs</code> save is backed up in browser storage before the first edit.</li>
+          <li><b>Restore Original Save</b> writes the backup back and reloads the game.</li>
+        </ul>
+      </article>
+
+      <article class="feature">
+        <div class="feature-top"><span class="ficon" aria-hidden="true">📺</span><h3>Free Rewarded Ads</h3></div>
+        <p>The GameDistribution SDK is stubbed so reward-ad calls resolve immediately as a success.</p>
+        <ul>
+          <li>Reward flows (revive, double gifts, free gifts) take the success path without an ad break.</li>
+          <li>The real SDK script injection is blocked inside the menu page.</li>
+        </ul>
+      </article>
+
+      <article class="feature">
+        <div class="feature-top"><span class="ficon" aria-hidden="true">🔄</span><h3>Reload Game (Keep Cheats)</h3></div>
+        <p>Restarts the game with God Mode and your speed setting kept.</p>
+        <ul>
+          <li>Old timers, animation frames, and audio contexts are stopped first so the previous run does not keep simulating.</li>
+        </ul>
+      </article>
+
+      <article class="feature wide">
+        <div class="feature-top"><span class="ficon" aria-hidden="true">🖱️</span><h3>Panel Controls</h3></div>
+        <p>Drag the header to move the panel anywhere, or tap the minus button to collapse it to the title bar. Its position and settings (God Mode, speed) persist in local storage.</p>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="notes-title">
+    <div class="section-head">
+      <div>
+        <h2 id="notes-title">Good to know</h2>
+        <p>Scope, limits, and caveats for this build.</p>
+      </div>
+    </div>
+    <div class="two-col">
+      <div class="info-card warn">
+        <h3><span aria-hidden="true">⚠️</span> Limitations</h3>
+        <ul>
+          <li><b>Build-specific.</b> Patch offsets target GameDistribution build <code>snow-rider-3d_gd_v5_0_6_6</code>. If the game updates, the hook does not bind and the panel shows a patch error instead of pretending to work.</li>
+          <li><b>Direct frame needed.</b> Code run on the top <code>snowrider3d.com</code> page cannot reach the cross-origin game frame.</li>
+          <li><b>Auto-rescue is not instant teleport.</b> The sled can tumble for about a second after leaving the course before the watchdog stands it back upright. The run is not reset.</li>
+          <li><b>Speed above 2× is frame-rate dependent</b> on very slow or software-rendered machines.</li>
+          <li><b>Save editor scope.</b> Six sleigh keys are pre-unlocked; the other five are bought with gifts in the shop. Individual shop purchases and achievement claims are not separately automated.</li>
+          <li><b>Free rewards.</b> The ad SDK is stubbed; in-game reward buttons were not individually clicked in automated tests.</li>
+        </ul>
+      </div>
+      <div class="info-card ok">
+        <h3><span aria-hidden="true">🧭</span> Scope &amp; testing</h3>
+        <ul>
+          <li><b>Local only.</b> Single-player client state. No server, account, or leaderboard is touched; multiply/online modes are outside the tested scope.</li>
+          <li><b>Verified flow.</b> God Mode ON/OFF, auto-rescue, Time Warp timing, save edit/restore persistence, reload-keeps-cheats, and F5 vanilla reload were exercised in headless Chromium with software WebGL.</li>
+          <li><b>Platform coverage.</b> Chromium on Linux only in the original test run; Firefox, Safari, and physical GPUs were not tested.</li>
+          <li><b>Site dialogs.</b> The cookie consent dialog on <code>snowrider3d.com</code> is the site's own; accept it if you use the site. Direct-frame use skips it.</li>
+          <li><b>No data leaves the page.</b> The menu only edits what is already in your browser tab.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="links">
+      <a class="link-btn primary" href="cheat-menu.js">Open cheat-menu.js</a>
+      <a class="link-btn" href="../README.md">Run instructions</a>
+      <a class="link-btn" href="https://html5.gamedistribution.com/rvvASMiM/3b79a8537ebc414fb4f9672a9b8c68c8/index.html" target="_blank" rel="noopener">Open Snow Rider 3D frame ↗</a>
+    </div>
+  </section>
+
+  <footer>Snow Rider 3D hack menu · folder <code>snow-rider-3d/</code> · <a href="../README.md">back to repo README</a></footer>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  function fallbackCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-copy]'), function (btn) {
+    btn.addEventListener('click', function () {
+      var target = document.getElementById(btn.getAttribute('data-copy'));
+      if (!target) return;
+      var text = target.textContent;
+      function done(ok) {
+        btn.textContent = ok ? 'Copied' : 'Select & copy';
+        btn.classList.toggle('done', ok);
+        window.setTimeout(function () { btn.textContent = 'Copy'; btn.classList.remove('done'); }, 1600);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(fallbackCopy(text)); });
+      } else {
+        done(fallbackCopy(text));
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
