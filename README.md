@@ -4,8 +4,8 @@ Paste-in cheat menus for browser games. No extensions, no installs — run them 
 
 | Game | Folder | Feature panel |
 |---|---|---|
-| Snow Rider 3D | [`snow-rider-3d/`](snow-rider-3d/) | [`info.html`](snow-rider-3d/info.html) |
-| Geometry Dash Lite | [`geometry-dash-lite/`](geometry-dash-lite/) | [`info.html`](geometry-dash-lite/info.html) |
+| Snow Rider 3D | [`snow-rider-3d/`](snow-rider-3d/) | [Open info panel](https://bobobebra.github.io/game-hack-menu/snow-rider-3d/info.html) · [`info.html`](snow-rider-3d/info.html) |
+| Geometry Dash Lite | [`geometry-dash-lite/`](geometry-dash-lite/) | [Open info panel](https://bobobebra.github.io/game-hack-menu/geometry-dash-lite/info.html) · [`info.html`](geometry-dash-lite/info.html) |
 
 ## Option 1 — Chrome DevTools
 
