@@ -2,11 +2,11 @@
 
 Paste-in cheat menus for browser games. No extensions, no installs — run them from Chrome DevTools or from the address bar with `javascript:`.
 
-| Game | Folder | Feature panel |
+| Game | Folder | Info panel |
 |---|---|---|
-| Snow Rider 3D | [`snow-rider-3d/`](snow-rider-3d/) | [`info.html`](snow-rider-3d/info.html) |
-| Geometry Dash Lite | [`geometry-dash-lite/`](geometry-dash-lite/) | [`info.html`](geometry-dash-lite/info.html) |
-| Slope | [`slope/`](slope/) | [`info.html`](slope/info.html) |
+| Snow Rider 3D | [`snow-rider-3d/`](snow-rider-3d/) | [`README.md`](snow-rider-3d/README.md) |
+| Geometry Dash Lite | [`geometry-dash-lite/`](geometry-dash-lite/) | [`README.md`](geometry-dash-lite/README.md) |
+| Slope | [`slope/`](slope/) | [`README.md`](slope/README.md) |
 
 ## Option 1 — Chrome DevTools
 
@@ -86,4 +86,4 @@ javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/mai
 
 ---
 
-Each game folder holds its `cheat-menu.js` and an `info.html` panel listing its features and notes. To add another game, create a new folder with those two files and add a row to the table above.
+Each game folder holds its `cheat-menu.js` and a `README.md` info panel listing its features, run steps and notes — open the folder on GitHub to see it rendered. To add another game, create a new folder with those two files and add a row to the table above.
