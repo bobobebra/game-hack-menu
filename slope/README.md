@@ -37,7 +37,7 @@ Type `javascript:` by hand, paste the rest on the same line, press Enter.
 javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/slope/cheat-menu.js').then(r=>r.text()).then(eval)
 ```
 
-> 💡 **If the console context cannot reach the game** (for example you pasted on the y8.com page), the menu shows a short alert with the direct link instead of changing the page. Open the direct game page — or pick the `storage.y8.com` frame in the DevTools console context menu — and run the command there. Press **F5** at any time to return to vanilla.
+> 💡 **Wait for the game before running the menu.** If the console context cannot reach the game (for example you pasted on the y8.com page), the menu shows a short alert with the direct link instead of changing the page — open the direct game page (or pick the `storage.y8.com` frame in the DevTools console context menu), wait for the game to load, then run the command again. Press **F5** at any time to return to vanilla.
 
 ## What the menu does
 
