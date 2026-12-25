@@ -4,8 +4,9 @@ Paste-in cheat menus for browser games. No extensions, no installs — run them 
 
 | Game | Folder | Feature panel |
 |---|---|---|
-| Snow Rider 3D | [`snow-rider-3d/`](snow-rider-3d/) | [Open info panel](https://bobobebra.github.io/game-hack-menu/snow-rider-3d/info.html) · [`info.html`](snow-rider-3d/info.html) |
-| Geometry Dash Lite | [`geometry-dash-lite/`](geometry-dash-lite/) | [Open info panel](https://bobobebra.github.io/game-hack-menu/geometry-dash-lite/info.html) · [`info.html`](geometry-dash-lite/info.html) |
+| Snow Rider 3D | [`snow-rider-3d/`](snow-rider-3d/) | [`info.html`](snow-rider-3d/info.html) |
+| Geometry Dash Lite | [`geometry-dash-lite/`](geometry-dash-lite/) | [`info.html`](geometry-dash-lite/info.html) |
+| Slope | [`slope/`](slope/) | [`info.html`](slope/info.html) |
 
 ## Option 1 — Chrome DevTools
 
@@ -61,6 +62,26 @@ fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/geometry-
 
 ```text
 javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/geometry-dash-lite/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+## Slope
+
+Open the official Y8 game page directly:
+
+<https://storage.y8.com/y8-studio/unity_webgl/Gani/slope_2026_v2/>
+
+> On `y8.com` the game runs in a cross-origin `storage.y8.com` frame, so a snippet pasted on the y8.com page cannot reach it. Use the direct link above, or click **Play** on y8.com, open DevTools → Console, pick the `storage.y8.com` frame in the context dropdown, and run the Console loader there.
+
+**DevTools Console**
+
+```js
+fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/slope/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+**Address bar**
+
+```text
+javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/slope/cheat-menu.js').then(r=>r.text()).then(eval)
 ```
 
 ---
