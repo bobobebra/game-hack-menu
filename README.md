@@ -7,6 +7,7 @@ Paste-in cheat menus for browser games. No extensions, no installs — run them 
 | Snow Rider 3D | [`snow-rider-3d/`](snow-rider-3d/) | [`README.md`](snow-rider-3d/README.md) |
 | Geometry Dash Lite | [`geometry-dash-lite/`](geometry-dash-lite/) | [`README.md`](geometry-dash-lite/README.md) |
 | Slope | [`slope/`](slope/) | [`README.md`](slope/README.md) |
+| Run 3 | [`run-3/`](run-3/) | [`README.md`](run-3/README.md) |
 
 ## Option 1 — Chrome DevTools
 
@@ -82,6 +83,26 @@ fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/slope/che
 
 ```text
 javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/slope/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+## Run 3
+
+Open the official HTML5 beta directly:
+
+<https://player03.com/run/3/beta/>
+
+> Run 3 is a top-level page (no iframe). Pasting the loader restarts the game in a fresh embedded copy on the same page and puts the panel in the top-right corner. The site's Content-Security-Policy blocks `javascript:` URLs in current Chrome, so use the **DevTools Console** command below (press F12, open the Console tab, paste, press Enter). Press **F5** for vanilla.
+
+**DevTools Console**
+
+```js
+fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/run-3/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+**Address bar**
+
+```text
+javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/run-3/cheat-menu.js').then(r=>r.text()).then(eval)
 ```
 
 ---
