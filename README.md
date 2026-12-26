@@ -16,6 +16,7 @@ Paste-in cheat menus for browser games. No extensions, no installs — run them 
 | OvO | [`ovo/`](ovo/) | [`README.md`](ovo/README.md) |
 | Fireboy and Watergirl | [`fireboy-and-watergirl/`](fireboy-and-watergirl/) | [`README.md`](fireboy-and-watergirl/README.md) |
 | Slither.io | [`slither-io/`](slither-io/) | [`README.md`](slither-io/README.md) |
+| Agar.io | [`agar-io/`](agar-io/) | [`README.md`](agar-io/README.md) |
 
 ## Option 1 — Chrome DevTools
 
@@ -273,6 +274,28 @@ fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/slither-i
 
 ```text
 javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/slither-io/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+## Agar.io
+
+Open Agar.io directly (top-level page, no iframe; a desktop Chrome user agent may be required to get past the site's CDN 403 check):
+
+<https://agar.io/>
+
+> **Local-only helper (online game).** Agar.io is server-authoritative, so this menu only changes your own tab: a camera zoom that drives the game's `core.playerZoom`, display toggles (dark theme, show mass, greyscale colours, hide minimap), and Split/Eject macro buttons that call the game's own `core.split()`/`core.eject()`. It does not change your mass, size, XP or survival on the server.
+>
+> Dismiss the privacy dialog(s) with real clicks, click **Play** and wait for your cell to spawn. Press F12, open the Console tab (context `top`) and paste the Console loader below. The panel appears top-right. Press **F5** for vanilla.
+
+**DevTools Console**
+
+```js
+fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/agar-io/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+**Address bar**
+
+```text
+javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/agar-io/cheat-menu.js').then(r=>r.text()).then(eval)
 ```
 
 ---
