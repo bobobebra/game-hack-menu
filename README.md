@@ -11,6 +11,7 @@ Paste-in cheat menus for browser games. No extensions, no installs — run them 
 | Moto X3M | [`moto-x3m/`](moto-x3m/) | [`README.md`](moto-x3m/README.md) |
 | Tunnel Rush | [`tunnel-rush/`](tunnel-rush/) | [`README.md`](tunnel-rush/README.md) |
 | Drift Boss | [`drift-boss/`](drift-boss/) | [`README.md`](drift-boss/README.md) |
+| 2048 | [`2048/`](2048/) | [`README.md`](2048/README.md) |
 
 ## Option 1 — Chrome DevTools
 
@@ -166,6 +167,26 @@ fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/drift-bos
 
 ```text
 javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/drift-boss/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+## 2048
+
+Open 2048 directly (top-level page, no iframe):
+
+<https://2048game.com/>
+
+> Click **AGREE** on the privacy bar if it covers the board. Press F12, open the Console tab and paste the Console loader below. The panel appears top-right; make **one move** with the arrow keys (or a swipe) so the menu connects to the running game (`Armed` → `ACTIVE`). Press **F5** for vanilla.
+
+**DevTools Console**
+
+```js
+fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/2048/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+**Address bar**
+
+```text
+javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/2048/cheat-menu.js').then(r=>r.text()).then(eval)
 ```
 
 ---
