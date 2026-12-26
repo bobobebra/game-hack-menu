@@ -14,6 +14,7 @@ Paste-in cheat menus for browser games. No extensions, no installs — run them 
 | 2048 | [`2048/`](2048/) | [`README.md`](2048/README.md) |
 | Chrome Dino Game | [`chrome-dino/`](chrome-dino/) | [`README.md`](chrome-dino/README.md) |
 | OvO | [`ovo/`](ovo/) | [`README.md`](ovo/README.md) |
+| Fireboy and Watergirl | [`fireboy-and-watergirl/`](fireboy-and-watergirl/) | [`README.md`](fireboy-and-watergirl/README.md) |
 
 ## Option 1 — Chrome DevTools
 
@@ -229,6 +230,26 @@ fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/ovo/cheat
 
 ```text
 javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/ovo/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+## Fireboy and Watergirl
+
+Open the playable Fireboy and Watergirl 1 page directly (top-level page, no iframe):
+
+<https://html5.gamedistribution.com/rvvASMiM/a55c9cc9c21e4fc683c8c6857f3d0c75/index.html>
+
+> Click **PLAY** on the Agame splash (skip the ad if one plays; click **Consent** if a cookie dialog covers the page), then **PLAY** on the title screen to start Level 1. Press F12, open the Console tab and paste the Console loader below. The panel appears top-right and shows `Armed` until a level is running. Press **F5** for vanilla.
+
+**DevTools Console**
+
+```js
+fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/fireboy-and-watergirl/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+**Address bar**
+
+```text
+javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/fireboy-and-watergirl/cheat-menu.js').then(r=>r.text()).then(eval)
 ```
 
 ---
