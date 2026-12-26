@@ -9,6 +9,7 @@ Paste-in cheat menus for browser games. No extensions, no installs — run them 
 | Slope | [`slope/`](slope/) | [`README.md`](slope/README.md) |
 | Run 3 | [`run-3/`](run-3/) | [`README.md`](run-3/README.md) |
 | Moto X3M | [`moto-x3m/`](moto-x3m/) | [`README.md`](moto-x3m/README.md) |
+| Tunnel Rush | [`tunnel-rush/`](tunnel-rush/) | [`README.md`](tunnel-rush/README.md) |
 
 ## Option 1 — Chrome DevTools
 
@@ -124,6 +125,26 @@ fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/moto-x3m/
 
 ```text
 javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/moto-x3m/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+## Tunnel Rush
+
+Open Tunnel Rush on Poki:
+
+<https://poki.com/en/g/tunnel-rush>
+
+> Tunnel Rush runs in a cross-origin `*.gdn.poki.com` frame, so the snippet must be pasted INSIDE the game frame. Dismiss the privacy dialog with **AGREE**, then open DevTools → Console, pick the `*.gdn.poki.com` `index.html` frame in the context dropdown, and paste the Console loader below. Pasting on the poki.com top page only shows an alert with these instructions. The loader restarts the game in a self-contained same-origin copy (no ad breaks) with the menu panel; press **F5** for vanilla.
+
+**DevTools Console**
+
+```js
+fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/tunnel-rush/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+**Address bar**
+
+```text
+javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/tunnel-rush/cheat-menu.js').then(r=>r.text()).then(eval)
 ```
 
 ---
