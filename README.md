@@ -10,6 +10,7 @@ Paste-in cheat menus for browser games. No extensions, no installs — run them 
 | Run 3 | [`run-3/`](run-3/) | [`README.md`](run-3/README.md) |
 | Moto X3M | [`moto-x3m/`](moto-x3m/) | [`README.md`](moto-x3m/README.md) |
 | Tunnel Rush | [`tunnel-rush/`](tunnel-rush/) | [`README.md`](tunnel-rush/README.md) |
+| Drift Boss | [`drift-boss/`](drift-boss/) | [`README.md`](drift-boss/README.md) |
 
 ## Option 1 — Chrome DevTools
 
@@ -145,6 +146,26 @@ fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/tunnel-ru
 
 ```text
 javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/tunnel-rush/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+## Drift Boss
+
+Open the playable Drift Boss page directly on Y8's storage host (top-level page, no iframe):
+
+<https://storage.y8.com/y8-studio/html5/common/drift_boss_v3/?key=8465263&value=238115>
+
+> Wait 10–25 seconds for the menu. If the Y8 **Consent** dialog appears, click **Consent**. Click the blue **Play** triangle and get into a run through the tutorial/booster screens, then press F12, open the Console tab and paste the Console loader below. You can also paste while the menu or tutorial is up: the status shows `Armed` and switches to `ACTIVE` once a run is live. Press **F5** for vanilla.
+
+**DevTools Console**
+
+```js
+fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/drift-boss/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+**Address bar**
+
+```text
+javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/drift-boss/cheat-menu.js').then(r=>r.text()).then(eval)
 ```
 
 ---
