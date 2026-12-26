@@ -12,6 +12,7 @@ Paste-in cheat menus for browser games. No extensions, no installs — run them 
 | Tunnel Rush | [`tunnel-rush/`](tunnel-rush/) | [`README.md`](tunnel-rush/README.md) |
 | Drift Boss | [`drift-boss/`](drift-boss/) | [`README.md`](drift-boss/README.md) |
 | 2048 | [`2048/`](2048/) | [`README.md`](2048/README.md) |
+| Chrome Dino Game | [`chrome-dino/`](chrome-dino/) | [`README.md`](chrome-dino/README.md) |
 
 ## Option 1 — Chrome DevTools
 
@@ -187,6 +188,26 @@ fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/2048/chea
 
 ```text
 javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/2048/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+## Chrome Dino Game
+
+Open the Chrome T-Rex runner directly (top-level page, no iframe):
+
+<https://wayou.github.io/t-rex-runner/>
+
+> Press F12, open the Console tab and paste the Console loader below. The panel appears top-right; press **Space** to start a run (or paste mid-run). Score and "HI" digits are drawn under the panel's default spot — drag the panel by its header to watch them. Press **F5** for vanilla.
+
+**DevTools Console**
+
+```js
+fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/chrome-dino/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+**Address bar**
+
+```text
+javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/chrome-dino/cheat-menu.js').then(r=>r.text()).then(eval)
 ```
 
 ---
