@@ -13,6 +13,7 @@ Paste-in cheat menus for browser games. No extensions, no installs — run them 
 | Drift Boss | [`drift-boss/`](drift-boss/) | [`README.md`](drift-boss/README.md) |
 | 2048 | [`2048/`](2048/) | [`README.md`](2048/README.md) |
 | Chrome Dino Game | [`chrome-dino/`](chrome-dino/) | [`README.md`](chrome-dino/README.md) |
+| OvO | [`ovo/`](ovo/) | [`README.md`](ovo/README.md) |
 
 ## Option 1 — Chrome DevTools
 
@@ -208,6 +209,26 @@ fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/chrome-di
 
 ```text
 javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/chrome-dino/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+## OvO
+
+Open the playable OvO page directly (top-level page, no iframe):
+
+<https://html5.gamedistribution.com/rvvASMiM/1377b99c10284c229423118a941af3b1/index.html>
+
+> Wait for the OvO logo / main menu. Press F12, open the Console tab and paste the Console loader below. The panel appears top-right under the timer; press **PLAY** in the game to start Level 1. Press **F5** for vanilla.
+
+**DevTools Console**
+
+```js
+fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/ovo/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+**Address bar**
+
+```text
+javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/ovo/cheat-menu.js').then(r=>r.text()).then(eval)
 ```
 
 ---
