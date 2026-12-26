@@ -8,6 +8,7 @@ Paste-in cheat menus for browser games. No extensions, no installs — run them 
 | Geometry Dash Lite | [`geometry-dash-lite/`](geometry-dash-lite/) | [`README.md`](geometry-dash-lite/README.md) |
 | Slope | [`slope/`](slope/) | [`README.md`](slope/README.md) |
 | Run 3 | [`run-3/`](run-3/) | [`README.md`](run-3/README.md) |
+| Moto X3M | [`moto-x3m/`](moto-x3m/) | [`README.md`](moto-x3m/README.md) |
 
 ## Option 1 — Chrome DevTools
 
@@ -103,6 +104,26 @@ fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/run-3/che
 
 ```text
 javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/run-3/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+## Moto X3M
+
+Open Moto X3M on Poki:
+
+<https://poki.com/en/g/moto-x3m>
+
+> Moto X3M runs in a cross-origin `*.gdn.poki.com` frame, so the snippet must be pasted INSIDE the game frame. Dismiss the privacy dialog with **AGREE**, click **Play**, press **Space** on the level map, then open DevTools → Console, pick the `*.gdn.poki.com` `index.html` frame in the context dropdown, and paste the Console loader below. Pasting on the poki.com top page only shows an alert with these instructions. **Unlock All** / **Restore Original Save** reload the game frame; paste the menu again after the menu screen returns. Press **F5** for vanilla.
+
+**DevTools Console**
+
+```js
+fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/moto-x3m/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+**Address bar**
+
+```text
+javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/moto-x3m/cheat-menu.js').then(r=>r.text()).then(eval)
 ```
 
 ---
