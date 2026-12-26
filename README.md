@@ -15,6 +15,7 @@ Paste-in cheat menus for browser games. No extensions, no installs — run them 
 | Chrome Dino Game | [`chrome-dino/`](chrome-dino/) | [`README.md`](chrome-dino/README.md) |
 | OvO | [`ovo/`](ovo/) | [`README.md`](ovo/README.md) |
 | Fireboy and Watergirl | [`fireboy-and-watergirl/`](fireboy-and-watergirl/) | [`README.md`](fireboy-and-watergirl/README.md) |
+| Slither.io | [`slither-io/`](slither-io/) | [`README.md`](slither-io/README.md) |
 
 ## Option 1 — Chrome DevTools
 
@@ -250,6 +251,28 @@ fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/fireboy-a
 
 ```text
 javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/fireboy-and-watergirl/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+## Slither.io
+
+Open Slither.io directly (top-level page, no iframe; a desktop Chrome user agent may be required to get past the site's CDN):
+
+<https://slither.io/>
+
+> **Local-only helper (online game).** Slither.io is server-authoritative, so this menu only changes your own view and input: a local camera zoom (0.25×–3×) and a boost toggle that holds the game's own accelerate flag. It does not change your mass, size or survival on the server.
+>
+> Press F12, open the Console tab and paste the Console loader below (at the menu or in a match). The panel appears top-right; type a nickname and click **Play** to enter a match. Press **F5** for vanilla.
+
+**DevTools Console**
+
+```js
+fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/slither-io/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+**Address bar**
+
+```text
+javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/slither-io/cheat-menu.js').then(r=>r.text()).then(eval)
 ```
 
 ---
