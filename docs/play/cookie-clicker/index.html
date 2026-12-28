@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html>
+<head>
+<base href="https://orteil.dashnet.org/cookieclicker/">
+<script>(function(){
+  var PREFIX = 'https://bobobebra.github.io/game-hack-menu/play/cookie-clicker/';
+  var M = {"https://orteil.dashnet.org/cookieclicker/base64.js":"_mirror/orteil.dashnet.org/cookieclicker/base64.js","https://orteil.dashnet.org/cookieclicker/style.css":"_mirror/orteil.dashnet.org/cookieclicker/style.css","https://orteil.dashnet.org/cookieclicker/showads.js":"_mirror/orteil.dashnet.org/cookieclicker/showads.js","https://orteil.dashnet.org/cookieclicker/main.js":"_mirror/orteil.dashnet.org/cookieclicker/main.js","https://orteil.dashnet.org/cookieclicker/img/darkNoise.jpg":"_mirror/orteil.dashnet.org/cookieclicker/img/darkNoise.jpg","https://orteil.dashnet.org/cookieclicker/img/darkNoiseTopBar.jpg":"_mirror/orteil.dashnet.org/cookieclicker/img/darkNoiseTopBar.jpg","https://orteil.dashnet.org/cookieclicker/img/discord.png":"_mirror/orteil.dashnet.org/cookieclicker/img/discord.png","https://orteil.dashnet.org/cookieclicker/img/tinyglobeSheet.gif":"_mirror/orteil.dashnet.org/cookieclicker/img/tinyglobeSheet.gif","https://orteil.dashnet.org/cookieclicker/img/topbarDiv.png":"_mirror/orteil.dashnet.org/cookieclicker/img/topbarDiv.png","https://orteil.dashnet.org/cookieclicker/img/weeHoodie.png":"_mirror/orteil.dashnet.org/cookieclicker/img/weeHoodie.png","https://orteil.dashnet.org/cookieclicker/img/spinnyBig.png":"_mirror/orteil.dashnet.org/cookieclicker/img/spinnyBig.png","https://orteil.dashnet.org/cookieclicker/img/shadedBorders.png":"_mirror/orteil.dashnet.org/cookieclicker/img/shadedBorders.png","https://orteil.dashnet.org/cookieclicker/img/spinnySmall.png":"_mirror/orteil.dashnet.org/cookieclicker/img/spinnySmall.png","https://orteil.dashnet.org/cookieclicker/img/blackGradient.png":"_mirror/orteil.dashnet.org/cookieclicker/img/blackGradient.png","https://orteil.dashnet.org/cookieclicker/img/frameBorder.png":"_mirror/orteil.dashnet.org/cookieclicker/img/frameBorder.png","https://orteil.dashnet.org/cookieclicker/img/shadedBordersSoft.png":"_mirror/orteil.dashnet.org/cookieclicker/img/shadedBordersSoft.png","https://orteil.dashnet.org/cookieclicker/img/empty.png":"_mirror/orteil.dashnet.org/cookieclicker/img/empty.png","https://orteil.dashnet.org/cookieclicker/img/panelGradientTop.png":"_mirror/orteil.dashnet.org/cookieclicker/img/panelGradientTop.png","https://orteil.dashnet.org/cookieclicker/img/panelGradientBottom.png":"_mirror/orteil.dashnet.org/cookieclicker/img/panelGradientBottom.png","https://orteil.dashnet.org/cookieclicker/img/panelMenu3.png":"_mirror/orteil.dashnet.org/cookieclicker/img/panelMenu3.png","https://orteil.dashnet.org/cookieclicker/img/prestigeBar.jpg":"_mirror/orteil.dashnet.org/cookieclicker/img/prestigeBar.jpg","https://orteil.dashnet.org/cookieclicker/img/prestigeBarCap.png":"_mirror/orteil.dashnet.org/cookieclicker/img/prestigeBarCap.png","https://orteil.dashnet.org/cookieclicker/img/panelGradientLeft.png":"_mirror/orteil.dashnet.org/cookieclicker/img/panelGradientLeft.png","https://orteil.dashnet.org/cookieclicker/img/panelGradientRight.png":"_mirror/orteil.dashnet.org/cookieclicker/img/panelGradientRight.png","https://orteil.dashnet.org/cookieclicker/img/panelVertical.png":"_mirror/orteil.dashnet.org/cookieclicker/img/panelVertical.png","https://orteil.dashnet.org/cookieclicker/img/panelHorizontal.png":"_mirror/orteil.dashnet.org/cookieclicker/img/panelHorizontal.png","https://orteil.dashnet.org/cookieclicker/img/blackGradientSmallTop.png":"_mirror/orteil.dashnet.org/cookieclicker/img/blackGradientSmallTop.png","https://orteil.dashnet.org/cookieclicker/img/AQWorlds_CookieClicker_300x40.png":"_mirror/orteil.dashnet.org/cookieclicker/img/AQWorlds_CookieClicker_300x40.png","https://orteil.dashnet.org/cf-fonts/s/merriweather/5.2.11/latin/900/normal.woff2":"_mirror/orteil.dashnet.org/cf-fonts/s/merriweather/5.2.11/latin/900/normal.woff2","https://orteil.dashnet.org/cdn-cgi/challenge-platform/h/g/scripts/jsd/17ee31ac63b7/main.js":"_mirror/orteil.dashnet.org/cdn-cgi/challenge-platform/h/g/scripts/jsd/17ee31ac63b7/main.js","https://orteil.dashnet.org/cdn-cgi/challenge-platform/h/g/jsd/oneshot/17ee31ac63b7/0.0006141811959416987:1798492229:oRHHbvztlE_y05zYZbOnC8KKwxd74hUT8lFa3JJ88UU/a713bd5accc9e86a":"_mirror/orteil.dashnet.org/cdn-cgi/challenge-platform/h/g/jsd/oneshot/17ee31ac63b7/0.0006141811959416987:1798492229:oRHHbvztlE_y05zYZbOnC8KKwxd74hUT8lFa3JJ88UU/a713bd5accc9e86a","https://orteil.dashnet.org/cookieconsent.css":"_mirror/orteil.dashnet.org/cookieconsent.css","https://orteil.dashnet.org/cookieclicker/loc/EN.js":"_mirror/orteil.dashnet.org/cookieclicker/loc/EN.js","https://orteil.dashnet.org/cookieclicker/img/heraldFlag.png":"_mirror/orteil.dashnet.org/cookieclicker/img/heraldFlag.png","https://orteil.dashnet.org/cookieclicker/img/money.png":"_mirror/orteil.dashnet.org/cookieclicker/img/money.png","https://orteil.dashnet.org/cookieclicker/img/featherLeft.png":"_mirror/orteil.dashnet.org/cookieclicker/img/featherLeft.png","https://orteil.dashnet.org/cookieclicker/img/lockOn.png":"_mirror/orteil.dashnet.org/cookieclicker/img/lockOn.png","https://orteil.dashnet.org/cookieclicker/img/storeTile.jpg":"_mirror/orteil.dashnet.org/cookieclicker/img/storeTile.jpg","https://orteil.dashnet.org/cf-fonts/s/merriweather/5.2.11/latin-ext/900/normal.woff2":"_mirror/orteil.dashnet.org/cf-fonts/s/merriweather/5.2.11/latin-ext/900/normal.woff2","https://orteil.dashnet.org/cf-fonts/s/merriweather/5.2.11/cyrillic/900/normal.woff2":"_mirror/orteil.dashnet.org/cf-fonts/s/merriweather/5.2.11/cyrillic/900/normal.woff2","https://orteil.dashnet.org/cookieclicker/img/featherRight.png":"_mirror/orteil.dashnet.org/cookieclicker/img/featherRight.png"};
+  function resolve(input) {
+    try {
+      var raw = (typeof input === 'string') ? input : (input && input.url ? input.url : String(input));
+      var abs = new URL(raw, document.baseURI);
+      var key = abs.origin + abs.pathname;
+      if (Object.prototype.hasOwnProperty.call(M, key)) return PREFIX + M[key];
+    } catch (e) { }
+    return null;
+  }
+  if (window.fetch) {
+    var of = window.fetch;
+    window.fetch = function (input, init) {
+      try {
+        var loc = resolve(input);
+        if (loc) {
+          if (typeof input === 'string') input = loc;
+          else if (window.Request && input instanceof Request) input = new Request(loc, input);
+        }
+      } catch (e) { }
+      return of.apply(this, arguments);
+    };
+  }
+  try {
+    var oo = XMLHttpRequest.prototype.open;
+    XMLHttpRequest.prototype.open = function () {
+      try {
+        if (arguments.length >= 2) {
+          var loc = resolve(arguments[1]);
+          if (loc) arguments[1] = loc;
+        }
+      } catch (e) { }
+      return oo.apply(this, arguments);
+    };
+  } catch (e) { }
+})();</script>
+
+<script>
+	var VERSION=2.058;
+	var BETA=0;
+	var SAVESUFFIX='';
+	var App=typeof App==='undefined'?0:App;
+	var PRESETMODS=[];
+	var LOCAL=true;
+</script>
+
+<!-- external -->
+<script type="text/javascript">
+	if (!LOCAL)
+	{
+		window.cookieconsent_options={"message":"Unsurprisingly, this website uses cookies for ads and traffic analysis.","dismiss":"Got it!","learnMore":"Learn more","link":"//orteil.dashnet.org/cookieconsentpolicy.html","target":"_blank","theme":"//orteil.dashnet.org/cookieconsent.css","domain":"dashnet.org"};
+		
+		var script=document.createElement('script');
+		script.src='//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/1.0.9/cookieconsent.min.js';
+		document.head.appendChild(script);
+	}
+</script>
+
+<!--<link href="https://fonts.googleapis.com/css?family=Kavoon&subset=latin,latin-ext" rel="stylesheet" type="text/css">-->
+<style type="text/css">@font-face {font-family:'Merriweather';font-style:normal;font-weight:900;src:url(/cf-fonts/s/merriweather/5.2.11/cyrillic/900/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Merriweather';font-style:normal;font-weight:900;src:url(/cf-fonts/s/merriweather/5.2.11/latin/900/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Merriweather';font-style:normal;font-weight:900;src:url(/cf-fonts/s/merriweather/5.2.11/cyrillic-ext/900/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Merriweather';font-style:normal;font-weight:900;src:url(/cf-fonts/s/merriweather/5.2.11/latin-ext/900/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Merriweather';font-style:normal;font-weight:900;src:url(/cf-fonts/s/merriweather/5.2.11/vietnamese/900/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}</style>
+
+<!-- Facebook Pixel Code -->
+	<script>
+	if (!LOCAL)
+	{
+		!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+		n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+		n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+		t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+		document,'script','https://connect.facebook.net/en_US/fbevents.js');
+		fbq('init', '357399801355203');
+		fbq('track', 'PageView');
+	}
+	</script>
+	<noscript><img height="1" width="1" style="display:none"
+	src="https://www.facebook.com/tr?id=357399801355203&ev=PageView&noscript=1"></noscript>
+<!-- end code -->
+<!-- /external -->
+
+<title>Cookie Clicker</title>
+<!--
+Code and graphics copyright Orteil, 2013-2026
+Feel free to alter this code to your liking, but please do not re-host it, do not profit from it and do not present it as your own.
+-->
+
+<meta name="viewport" content="width=900, initial-scale=1">
+<link rel="shortcut icon" href="img/favicon.ico" />
+<script src="https://bobobebra.github.io/game-hack-menu/play/cookie-clicker/_mirror/orteil.dashnet.org/cookieclicker/base64.js"></script>
+
+<link href="style.css?v=10c" rel="stylesheet" type="text/css">
+<script src="https://bobobebra.github.io/game-hack-menu/play/cookie-clicker/_mirror/orteil.dashnet.org/cookieclicker/main.js"></script>
+
+<!-- ad -->
+<script type="text/javascript">
+	if (LOCAL)
+	{
+		adsbygoogle=window.adsbygoogle={
+			enabled:true,
+			loaded:true,
+			push:function(){return;},
+			google_ad_client:"",
+			enable_page_level_ads:true
+		}
+	}
+</script>
+<script src="https://bobobebra.github.io/game-hack-menu/play/cookie-clicker/_mirror/orteil.dashnet.org/cookieclicker/showads.js"></script><!-- this just detects adblockers so we can adjust the layout and play nice -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({
+          google_ad_client: "ca-pub-5622691057838054",
+          enable_page_level_ads: true
+     });
+</script>
+<!-- /ad -->
+
+<!--[if IE]>
+<style type="text/css">
+	#ifIE9{display:block;}
+</style>
+<![endif]-->
+
+<!--[if lt IE9]><script src="excanvas.compiled.js"></script><![endif]-->
+</head>
+<body>
+
+<div id="wrapper">
+
+	<div id="topBar">
+		<!--<div><a href="//dashnet.org" target="_blank" id="topbarDashnet">DashNet</a></div>-->
+		<!--<div style="width:80px;"><div style="width:80px;height:32px;background:url(img/DashnetLogoTiny.png);position:absolute;left:0px;top:0px;pointer-events:none;opacity:0.5;"></div><a style="opacity:0;" href="//dashnet.org" target="_blank" id="topbarDashnet">DashNet</a></div>-->
+		<div style="padding:0px;height:100%;"><a style="background:linear-gradient(0deg,rgba(95,22,255,0.5),rgba(182,22,255,0.25));height:24px;display:inline-block;padding:8px;padding-bottom:0px;font-variant:small-caps;color:#b76fff;text-shadow:0px 1px 2px #1b0031;" href="//dashnet.org" target="_blank" id="topbarDashnet">DashNet</a></div>
+		<!--<div style="padding-left:58px;"><div style="width:56px;height:32px;background:url(img/CookieClickerLogoTiny.png);position:absolute;left:4px;top:0px;pointer-events:none;opacity:0.5;"></div>&trade; &copy; <a href="//orteil.dashnet.org" target="_blank" id="topbarOrteil">Orteil</a>, 2025</div>-->
+		<!--<div><b style="font-weight:bold;">Cookie Clicker</b>&trade; &copy; <a href="//orteil.dashnet.org" target="_blank" id="topbarOrteil">Orteil</a>, 2025</div>-->
+		<div><a href="">Cookie Clicker</a>&trade; &copy; <a href="//orteil.dashnet.org" target="_blank" id="topbarOrteil">Orteil</a>, 2026</div>
+		<div><a href="https://orteil42.tumblr.com" target="_blank" id="topbarTumblr">tumblr</a></div>
+		<div><a href="https://orteil42.bsky.social" target="_blank" id="topbarTwitter">bluesky</a></div>
+		<div style="position:relative;"><div style="width:22px;height:32px;background:url(img/discord.png);position:absolute;left:0px;top:0px;pointer-events:none;"></div><a href="https://discordapp.com/invite/cookie" target="_blank" style="padding-left:18px;" id="topbarDiscord">Discord</a></div>
+		<div style="position:relative;"><div style="width:25px;height:32px;background:url(img/weeHoodie.png);position:absolute;left:-2px;top:0px;pointer-events:none;"></div><a class="blueLink" href="https://www.redbubble.com/people/dashnet" target="_blank" style="padding-left:12px;" id="topbarMerch">Merch!</a></div>
+		<div style="position:relative;display:none;font-weight:bold;min-width:24px;text-align:center;" id="heralds"><div style="position:absolute;top:-4px;width:31px;height:39px;background:url(img/heraldFlag.png);left:50%;margin-left:-15px;pointer-events:none;"></div><div id="heraldsAmount" style="position:relative;z-index:10;text-shadow:0px 1px 0px #000,0px 0px 6px #ff00e4;color:#fff;">-</div></div>
+		<div><a class="lightblueLink" style="font-weight:bold;" href="https://play.google.com/store/apps/details?id=org.dashnet.cookieclicker" target="_blank" id="topbarMobileCC">Cookie Clicker for Android</a></div>
+		<div><a class="lightblueLink" style="font-weight:bold;" href="https://store.steampowered.com/app/1454400/Cookie_Clicker/" target="_blank" id="topbarSteamCC">Cookie Clicker on Steam</a></div>
+		<!--<div><a href="//orteil.dashnet.org/randomgen/" target="_blank" id="topbarRandomgen">RandomGen</a></div>
+		<div><a href="//orteil.dashnet.org/igm/" target="_blank" id="topbarIGM">Idle Game Maker</a></div>-->
+		<div style="float:right;position:relative;"><div id="tinyglobe" style="position:absolute;top:-4px;width:22px;height:22px;background:url(img/tinyglobeSheet.gif);right:4px;top:4px;pointer-events:none;"></div><a id="changeLanguage" style="font-variant:small-caps;padding-right:20px;" onmouseover="INTERVAL_TINYGLOBE=setInterval(function(){var tinyglobe=document.getElementById('tinyglobe');tinyglobe.style.backgroundPosition=(parseInt(tinyglobe.style.backgroundPosition)-22)+'px';},30);" onmouseout="clearInterval(INTERVAL_TINYGLOBE);">Change language</a><script>document.getElementById('tinyglobe').style.backgroundPosition=(-[0,19,27][Math.floor(Math.random()*3)]*22)+'px';</script></div>
+		<div id="topbarOtherVersions" style="float:right;z-index:10000000;" class="hoverer">
+			Other versions
+			<div class="hoverable">
+				<a href="../" target="_blank" id="linkVersionLive">Live version</a>
+				<a href="beta" target="_blank" id="linkVersionBeta">Try the beta!</a>
+				<a href="//orteil.dashnet.org/cookieclicker/v10466" target="_blank" id="linkVersionOld">v. 1.0466</a>
+				<a href="//orteil.dashnet.org/experiments/cookie/" target="_blank">Classic</a>
+			</div>
+		</div>
+		<div id="topBarEnd" style="float:right;padding:0px;"></div>
+	</div>
+	<div id="game">
+		<div id="versionNumber" class="title"></div>
+		<script>document.getElementById('versionNumber').innerHTML='v. '+VERSION;</script>
+		<div id="offGameMessageWrap">
+			<div id="offGameMessage">
+				<div id="loader">
+					<div class="spinnyBig"></div>
+					<div class="spinnySmall"></div>
+					<div id="loading" class="title">Loading...</div>
+					<div id="failedToLoad" class="title">This is taking longer than expected.<br>
+					<div style="font-size:65%;line-height:120%;"><!-- error -->Slow connection? If not, please make sure your javascript is enabled, then refresh.<br>
+					If problems persist, this might be on our side - wait a few minutes, then hit ctrl+f5!<!-- /error --></div></div>
+					<div id="ifIE9" class="title" style="font-size:100%;line-height:120%;">Your browser may not be recent enough to run Cookie Clicker.<br>You might want to update, or switch to a more modern browser such as Chrome or Firefox.</div>
+				</div>
+			</div>
+		</div>
+
+		<canvas id="backgroundCanvas"></canvas>
+		
+		<div id="goldenCookie" class="goldenCookie"></div>
+		<div id="seasonPopup" class="seasonPopup"></div>
+		<div id="shimmers"></div>
+		<div id="alert"></div>
+		<div id="particles"></div>
+		<div id="sparkles" class="sparkles"></div>
+		<div id="notes"></div>
+		<div id="darken"></div>
+		<div id="toggleBox" class="framed prompt"></div>
+		<div id="promptAnchor"><div id="prompt" class="framed"><div id="promptContent"></div><div id="promptClose" class="close" style="display:none;" onclick="PlaySound('snd/tickOff.mp3');Game.ClosePrompt();">x</div></div></div>
+		<div id="ascend">
+			<div id="ascendBG"></div>
+			<div id="ascendZoomable"><div id="ascendContent"><div id="ascendUpgrades" style="position:absolute;"></div></div></div>
+			<div id="ascendOverlay"></div>
+		</div>
+		
+		<div id="debug"><div id="devConsole" class="framed"></div><div id="debugLog"></div></div>
+		
+		<div id="sectionLeft" class="inset">
+			<canvas id="backgroundLeftCanvas" style="z-index:5;"></canvas>
+			<div class="blackFiller"></div>
+			<div class="blackGradient"></div>
+			<div id="sectionLeftInfo"></div>
+			<div id="cookies" class="title"></div>
+			<div id="bakeryNameAnchor"><div id="bakeryName" class="title"></div></div>
+			<div id="specialPopup" class="framed prompt offScreen"></div>
+			<div id="buffs" class="crateBox"></div>
+			<div id="cookieAnchor">
+				<button id="bigCookie"></button>
+				<div id="cookieNumbers"></div>
+			</div>
+			<div id="sectionLeftExtra"></div>
+		</div>
+
+		<div class="separatorLeft" id="leftBeam"></div>
+		<div class="separatorRight" id="rightBeam"></div>
+
+		<div id="sectionMiddle" class="inset">
+			<div id="comments" class="inset title">
+				<div id="prefsButton" class="panelButton"><div class="subButton">Options</div></div>
+				<div id="statsButton" class="panelButton"><div>Stats</div></div>
+				<div id="logButton" class="panelButton"><div>Info</div><div id="checkForUpdate">New update!</div></div>
+				<div id="legacyButton" class="panelButton"><div class="subButton">Legacy</div><div id="ascendMeterContainer" class="smallFramed meterContainer"><div id="ascendMeter" class="meter filling"></div></div><div class="roundedPanel" id="ascendNumber"></div><div id="ascendTooltip" class="framed"></div></div>
+				<div id="commentsText">
+					<div id="commentsText1" class="commentsText"></div>
+					<div id="commentsText2" class="commentsText"></div>
+				</div>
+				<div class="separatorBottom"></div>
+			</div>
+			<div id="centerArea">
+				<div id="buildingsTitle" class="inset title zoneTitle">Buildings</div>
+				<div id="buildingsMaster"></div>
+				<div id="rows"></div>
+				<div id="menu"></div>
+			</div>
+		</div>
+		
+		<div id="sectionRight" class="inset">
+			<!-- ad -->
+			<div class="ifNoAds" style="width:300px;text-align:center;padding:8px 0px;background:rgba(0,0,0,0.95);font-size:10px;opacity:0.5;text-shadow:0px 0px 2px #000,0px 1px 0px #000;text-align:center;">
+				<!--Cookie Clicker is mainly supported by ads.<br>Consider unblocking our site!-->
+			</div>
+			<div id="smallSupport" style="width:300px;text-align:center;padding-bottom:40px;background:rgba(0,0,0,0.5);position:relative;z-index:100;">
+				
+				<!-- Cookie Clicker Header Responsive -->
+				<ins class="adsbygoogle"
+					 style="display:block;margin:auto;width:300px;max-height:300px;overflow:hidden;"
+					 data-ad-client="ca-pub-5622691057838054"
+					 data-ad-slot="4603093678"
+					 data-ad-format="rectangle"
+					 data-full-width-responsive="true"></ins>
+				<script>
+				(adsbygoogle = window.adsbygoogle || []).push({});
+				</script>
+				
+				<script>
+				if (!LOCAL)
+				{
+					document.addEventListener('DOMContentLoaded',function(){
+						setTimeout(function(){
+							var adSlot=document.querySelector("ins[data-ad-slot='4603093678']");
+							if(typeof adsbygoogle == 'undefined' || (adSlot && adSlot.getAttribute('data-ad-status')=='unfilled'))
+							{
+								var backfill=document.createElement('div');backfill.innerHTML='<iframe style="border:none;" src="https://serve.app.playsaurus.com/ad-campaigns/9bf4f856-f25c-430d-88b3-b61dabefe175/embed" width="300" height="250" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer-when-downgrade"></iframe>';
+								adSlot.parentNode.replaceChild(backfill,adSlot);
+							}
+						},3000);
+					});
+				}
+				</script>
+				
+				<div class="supportComment">&#11165; Sponsored link &#11165;</div>
+			</div>
+			<!-- /ad -->
+			<div id="store">
+				<div id="storeTitle" class="inset title zoneTitle">Store</div>
+				<div id="toggleUpgrades" class="storeSection upgradeBox"></div>
+				<div id="techUpgrades" class="storeSection upgradeBox"></div>
+				<div id="vaultUpgrades" class="storeSection upgradeBox"></div>
+				<div id="upgrades" class="storeSection upgradeBox"></div>
+				<div id="products" class="storeSection"></div>
+			</div>
+			<!-- ad -->
+			<div id="detectAds" class="adBanner" style="background:transparent;width:1px;height:1px;"></div>
+			<div id="support" style="margin-top:130px;">
+				<div class="supportComment">&#11167; Sponsored links &#11167;</div>
+				<div style="position:relative;">
+				
+					<div style="position:relative;z-index:100;min-height:250px;">
+					
+						<!-- Cookie Clicker Responsive -->
+						<ins class="adsbygoogle"
+							 style="display:block;margin:auto;"
+							 data-ad-client="ca-pub-5622691057838054"
+							 data-ad-slot="5257699793"
+							 data-ad-format="auto"
+							 data-full-width-responsive="true"></ins>
+						<script>
+						(adsbygoogle = window.adsbygoogle || []).push({});
+						</script>
+				
+						<script>
+						if (!LOCAL)
+						{
+							document.addEventListener('DOMContentLoaded',function(){
+								setTimeout(function(){
+									var adSlot=document.querySelector("ins[data-ad-slot='5257699793']");
+									if(typeof adsbygoogle == 'undefined' || (adSlot && adSlot.getAttribute('data-ad-status')=='unfilled'))
+									{
+										var backfill=document.createElement('div');backfill.innerHTML='<iframe style="border:none;" src="https://serve.app.playsaurus.com/ad-campaigns/9bf13979-1171-4526-8e95-dcb2e0debbf9/embed" width="300" height="600" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer-when-downgrade"></iframe>';
+										adSlot.parentNode.replaceChild(backfill,adSlot);
+									}
+								},3000);
+							});
+						}
+						</script>
+						
+						<div style="height:32px;"></div>
+						
+						<div id="adPlaysaurus"></div>
+						
+						<div style="height:32px;"></div>
+						
+						<div id="adAQ"></div>
+						
+						<script>
+						if (!LOCAL)
+						{
+							document.addEventListener('DOMContentLoaded',function(){
+								<!-- Playsaurus banner -->
+								document.getElementById('adPlaysaurus').innerHTML='<iframe class="ad" style="border:none;" src="https://serve.app.playsaurus.com/ad-campaigns/9bf75822-eb31-4650-90d3-3efeeb3d09c6/embed" width="300" height="64" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer-when-downgrade"></iframe>';
+								
+							
+								<!-- AdventureQuest Worlds banner -->
+								document.getElementById('adAQ').innerHTML='<a class="ad" id="aqad" href="http://www.aq.com/landing/cookie/?utm_campaign=AQW_CookieClicker&utm_source=CookieClicker" target="_blank" title="AdventureQuest Worlds" style="background:url(img/AQWorlds_CookieClicker_300x40.png) no-repeat;width:300px;height:64px;display:block;position:relative;margin:0px auto;"></a>';
+							});
+						}
+						</script>
+						
+					</div>
+					
+				</div>
+			</div>
+			<!-- /ad -->
+		</div>
+		
+		<div id="tooltipAnchor"><div id="tooltip" class="framed" onMouseOut="Game.tooltip.hide();"></div></div>
+		<div id="preloadImages" style="display:none;"></div>
+
+	</div>
+
+</div>
+
+
+<script>
+(function(){var code=function(){
+/*
+ * ============================================================================
+ *  COOKIE CLICKER — CHEAT MENU  (single-file paste-in console snippet)
+ *  For https://orteil.dashnet.org/cookieclicker/  (official Orteil / DashNet
+ *  browser game, v2.058, top-level page, no game iframe; HTML5 + Canvas)
+ * ----------------------------------------------------------------------------
+ *  HOW TO USE (console snippet)
+ *    1. Open https://orteil.dashnet.org/cookieclicker/.
+ *       - If the Google "Funding Choices" consent layer is covering the game,
+ *         click its button (or its bottom area - it is an overlay, not part of
+ *         the game).
+ *       - If a language list is shown, pick English (the game reloads once).
+ *       - Wait until the big cookie and the left cookie counter are visible.
+ *    2. Press F12 -> Console, paste this whole file, press Enter.
+ *       (If Chrome asks before letting you paste, type `allow pasting` first.)
+ *    3. The panel appears in the top-right corner. F5 reloads the page =
+ *       vanilla (the menu is not persisted; only its settings + backup key
+ *       stay in localStorage so a re-paste remembers them).
+ *
+ *  CHEATS
+ *    - Auto Golden Cookies (main switch): while ON, any golden cookie on screen
+ *      is claimed after ~0.3 s, and a fresh golden cookie is spawned every 8 s
+ *      (the game's own shimmer/pop path, so buffs, cookies, achievements and
+ *      "golden cookie clicks" count normally). OFF stops spawning/claiming;
+ *      natural golden cookies then wait for your click like vanilla.
+ *    - Time Warp: 0.25x - 3x game speed via the game's own tick. Faster speeds
+ *      run extra Game.Logic ticks per frame (income, Game.T, golden-cookie
+ *      timers and buff timers all live in Logic), so they scale together;
+ *      slower speeds skip frames. Presets 0.5x / 1x / 2x / 3x.
+ *    - Add Cookies: +1 Million, +1 Billion or a custom amount through
+ *      Game.Earn (counts as cookies earned, unlocks achievements normally).
+ *    - CpS Boost x1 / x10 / x100: multiplies cookies-per-second income
+ *      (stacks with buffs; shown in the game's HUD). x1 = normal.
+ *    - Mega Click x100: each click on the big cookie earns 100x its normal
+ *      click value (still one click, particles and counters included).
+ *    - Spawn Golden Cookie: creates one golden cookie right now.
+ *    - Save Backup / Restore Backup: Backup flushes the game's real save
+ *      (Game.WriteSave -> localStorage[Game.SaveTo]) and stores those exact
+ *      bytes under a separate localStorage key. Restore feeds them back to
+ *      Game.ImportSaveCode and writes the identical bytes to the game's save
+ *      key, so the original progress is back byte-for-byte (survives reload).
+ *      The backup key survives F5, so it can still be restored after a reload
+ *      once the menu is pasted again.
+ *    - Unlock Everything (RuinTheFun): calls the game's own Game.RuinTheFun()
+ *      (all upgrades, all achievements, 1e30 cookies, max specials, dragon /
+ *      santa levels). Takes an automatic backup first if none exists and keeps
+ *      the existing backup, so Restore Backup reverts.
+ *    - Reload Page: plain location.reload() - comes back vanilla.
+ *
+ *  Everything runs locally in your browser. No data leaves the page.
+ *  Build-specific: tested against official Cookie Clicker v2.058
+ *  (main.js?v=13h, SaveTo = "CookieClickerGame"). If the site updates the
+ *  game, hook points may change.
+ * ============================================================================
+ */
+(function () {
+  'use strict';
+
+  var GAME_URL = 'https://orteil.dashnet.org/cookieclicker/';
+  var CFG = {
+    gameName: 'Cookie Clicker',
+    pageRe: /\/game-hack-menu\/play\/cookie-clicker\//i,
+    wrongPageMsg: 'Cookie Clicker cheat menu:\n\nOpen ' + GAME_URL + ' first (wait for the big cookie), then paste this snippet in the page console.',
+    loadingMsg: 'Cookie Clicker cheat menu:\n\nThe game is still loading. Wait until the big cookie is visible, then paste this snippet again.',
+    storageKey: '__glc_cc_settings_v1',
+    backupKey: '__glc_cc_backup_v1'
+  };
+  var GOLDEN_INTERVAL_MS = 8000;
+  var GOLDEN_CLAIM_DELAY_MS = 300;
+  var MEGA_MULT = 100;
+  var win = window, doc = document;
+
+  // Already installed? Just bring the panel back.
+  try {
+    if (win.__GLC && win.__GLC._diag) {
+      var pr = doc.getElementById('glc-panel');
+      if (pr) pr.classList.remove('glc-min');
+      console.log('[GLC] Cookie Clicker cheat menu already installed.');
+      return;
+    }
+  } catch (e0) { }
+
+  function looksLikeGame() {
+    try {
+      return !!(win.Game && typeof win.Game === 'object' && win.Game.ready &&
+        typeof win.Game.Loop === 'function' && typeof win.Game.Logic === 'function' &&
+        typeof win.Game.WriteSave === 'function' && typeof win.Game.ImportSaveCode === 'function' &&
+        typeof win.Game.ClickCookie === 'function' && typeof win.Game.SaveTo === 'string' &&
+        win.Game.Objects && doc.getElementById('bigCookie'));
+    } catch (e) { return false; }
+  }
+  if (!looksLikeGame()) {
+    var rightUrl = CFG.pageRe.test(location.href);
+    try { alert(rightUrl ? CFG.loadingMsg : CFG.wrongPageMsg); } catch (e1) { }
+    console.warn('[GLC] Cookie Clicker: ' + (rightUrl ? 'game not ready yet - wait for the big cookie and paste again.' : 'open ' + GAME_URL + ' first.'));
+    return;
+  }
+
+  var G = win.Game;
+  try { console.log('[GLC] Cookie Clicker runtime active (v' + G.version + ', save key "' + G.SaveTo + '")'); } catch (eLog) { }
+
+  var nowReal = (win.performance && win.performance.now) ? win.performance.now.bind(win.performance) : Date.now;
+  var state = {
+    god: true, speed: 1, cpsMult: 1, megaClick: false, installed: false,
+    warpAcc: 0, warpExtras: 0, warpSkips: 0, warpErr: '',
+    goldenClaimed: 0, goldenSpawned: 0, lastGoldenSpawn: 0, goldenErr: '',
+    megaClicks: 0, megaClickErr: '',
+    restoreNote: '', toast: '', toastType: '', toastUntil: 0
+  };
+  try {
+    var saved = JSON.parse(win.localStorage.getItem(CFG.storageKey) || '{}');
+    if (typeof saved.god === 'boolean') state.god = saved.god;
+    if (typeof saved.speed === 'number' && saved.speed >= 0.25 && saved.speed <= 3) state.speed = Math.round(saved.speed * 100) / 100;
+    if (saved.cpsMult === 1 || saved.cpsMult === 10 || saved.cpsMult === 100) state.cpsMult = saved.cpsMult;
+    if (typeof saved.megaClick === 'boolean') state.megaClick = saved.megaClick;
+  } catch (e2) { }
+  function saveSettings() {
+    try { win.localStorage.setItem(CFG.storageKey, JSON.stringify({ god: state.god, speed: state.speed, cpsMult: state.cpsMult, megaClick: state.megaClick })); } catch (e3) { }
+  }
+  function toast(msg, type, ms) { state.toast = msg; state.toastType = type || ''; state.toastUntil = nowReal() + (ms || 3200); refreshUI(); }
+  function errMsg(e) { return String((e && e.message) || e); }
+  function fmtNum(n) {
+    n = Number(n);
+    if (!isFinite(n)) return String(n);
+    if (Math.abs(n) >= 1e12) return n.toExponential(2).replace('e+', 'e');
+    return Math.round(n).toLocaleString('en-US');
+  }
+  function clockStr(t) {
+    var d = new Date(t);
+    function p(n) { return (n < 10 ? '0' : '') + n; }
+    return p(d.getHours()) + ':' + p(d.getMinutes()) + ':' + p(d.getSeconds());
+  }
+
+  /* ========================================================================
+   *  1. GAME HOOKS
+   *     - Game.CalculateGains wrapper: CpS Boost multiplier
+   *     - Game.Loop wrapper: Time Warp (extra Logic/shimmers/buffs ticks)
+   *     - capture click listener: Mega Click on #bigCookie
+   *     - tick(): Auto Golden Cookies
+   * ====================================================================== */
+  function installHooks() {
+    if (win.__GLC_CC_HOOKS__) return;
+    win.__GLC_CC_HOOKS__ = true;
+
+    // --- CpS Boost: multiply the recalculated cookies-per-second ---
+    var origCalc = G.CalculateGains;
+    G.CalculateGains = function () {
+      var r = origCalc.apply(this, arguments);
+      try { if (state.cpsMult && state.cpsMult !== 1) G.cookiesPs *= state.cpsMult; } catch (eC) { }
+      return r;
+    };
+
+    // --- Time Warp: pace the game's own Loop, never touching vanilla at 1x ---
+    var origLoop = G.Loop;
+    G.Loop = function () {
+      var sp = state.speed;
+      if (!(sp > 0) || Math.abs(sp - 1) < 0.001 || G.timedout) { state.warpAcc = 0; return origLoop.apply(G, arguments); }
+      var base = 1000 / G.fps;
+      if (sp < 1) {
+        // Slower: run only a fraction of frames (and pin Game.time so the
+        // loop's own latency catch-up does not undo the slow-down).
+        state.warpAcc += sp;
+        if (state.warpAcc < 1 - 1e-9) { state.warpSkips++; win.setTimeout(G.Loop, base); return; }
+        state.warpAcc -= 1;
+        G.time = Date.now() - base;
+        return origLoop.apply(G, arguments);
+      }
+      // Faster: pin Game.time so the original loop runs exactly one Logic,
+      // then run the remaining Logic ticks ourselves. Game.Logic already ends
+      // with updateShimmers(), updateBuffs(), UpdateTicker(), Game.T++ and
+      // realT, so one extra Logic() is one complete extra game tick.
+      G.time = Date.now() - base;
+      var r = origLoop.apply(G, arguments);
+      state.warpAcc += (sp - 1);
+      var extra = Math.floor(state.warpAcc + 1e-9);
+      state.warpAcc -= extra;
+      for (var i = 0; i < extra; i++) {
+        try { G.Logic(); state.warpExtras++; }
+        catch (eW) { state.warpErr = errMsg(eW); }
+      }
+      return r;
+    };
+
+    // --- Mega Click: intercept big-cookie clicks before the game's own handler ---
+    doc.addEventListener('click', function (e) {
+      if (!state.megaClick) return;
+      var t = e.target;
+      if (!t || !t.closest || !t.closest('#bigCookie')) return;
+      try {
+        e.preventDefault();
+        e.stopPropagation();
+        var baseVal = (typeof G.computedMouseCps === 'number' && G.computedMouseCps > 0) ? G.computedMouseCps : 1;
+        G.lastActivity = G.time;
+        G.ClickCookie(e, baseVal * MEGA_MULT);
+        state.megaClicks++;
+        state.megaClickErr = '';
+      } catch (eM) { state.megaClickErr = errMsg(eM); }
+    }, true);
+
+    // Apply a remembered multiplier immediately.
+    if (state.cpsMult !== 1) {
+      try { G.recalculateGains = 1; G.CalculateGains(); } catch (eR) { }
+    }
+  }
+
+  // --- Auto Golden Cookies (runs from the 100 ms panel tick) ---
+  function goldenTick() {
+    if (!state.god) return;
+    var now = nowReal();
+    try {
+      var list = (G.shimmers || []).slice();
+      for (var i = 0; i < list.length; i++) {
+        var s = list[i];
+        if (!s || s.type !== 'golden' || s.popped) continue;
+        if (typeof s.__glcSeen !== 'number') s.__glcSeen = now;
+        if (now - s.__glcSeen >= GOLDEN_CLAIM_DELAY_MS) {
+          try {
+            s.pop();
+            state.goldenClaimed++;
+            if (s.__glcAuto) state.goldenSpawned++;
+          } catch (eP) { }
+        }
+      }
+      if (now - state.lastGoldenSpawn >= GOLDEN_INTERVAL_MS) {
+        var hasGolden = false;
+        for (var j = 0; j < G.shimmers.length; j++) {
+          var x = G.shimmers[j];
+          if (x && x.type === 'golden' && !x.popped) { hasGolden = true; break; }
+        }
+        if (!hasGolden) {
+          var ns = new G.shimmer('golden');
+          ns.spawnLead = 1;
+          ns.__glcAuto = true;
+          ns.__glcSeen = now - (GOLDEN_CLAIM_DELAY_MS - 150); // claim on the next tick
+          state.lastGoldenSpawn = now;
+          state.goldenErr = '';
+        }
+      }
+    } catch (eG) { state.goldenErr = errMsg(eG); }
+  }
+
+  function spawnGolden() {
+    try {
+      var s = new G.shimmer('golden');
+      s.spawnLead = 1;
+      toast('Golden cookie spawned' + (state.god ? ' - Auto Golden Cookies will claim it.' : ' - click it before it fades.'), 'ok', 3000);
+      return s;
+    } catch (e) { toast('Spawn failed: ' + errMsg(e), 'bad', 4000); return null; }
+  }
+
+  function addCookies(n, label) {
+    n = Number(n);
+    if (!isFinite(n) || n <= 0) { toast('Enter a positive number of cookies.', 'warn', 3000); return false; }
+    try {
+      G.Earn(n);
+      toast('Added ' + (label || fmtNum(n)) + ' cookies (also counts toward cookies earned).', 'ok', 2800);
+      return true;
+    } catch (e) { toast('Add cookies failed: ' + errMsg(e), 'bad', 4000); return false; }
+  }
+
+  function setCpsMult(m) {
+    if (m !== 1 && m !== 10 && m !== 100) return;
+    state.cpsMult = m;
+    saveSettings();
+    try { G.recalculateGains = 1; G.CalculateGains(); } catch (e) { toast('CpS recalc failed: ' + errMsg(e), 'bad', 4000); }
+    refreshUI();
+    if (m === 1) toast('CpS boost off - normal income.', 'warn', 2400);
+    else toast('CpS boost x' + m + ' - income and HUD CpS are ' + m + 'x normal.', 'ok', 3000);
+  }
+
+  function setSpeed(v) {
+    if (!(v >= 0.25 && v <= 3)) return;
+    var nv = Math.round(v * 100) / 100;
+    if (nv === state.speed) { refreshUI(); return; }
+    state.speed = nv;
+    state.warpAcc = 0;
+    saveSettings();
+    refreshUI();
+  }
+
+  /* ---------------- backup / restore / unlock ---------------- */
+  function readBackup() {
+    try {
+      var raw = win.localStorage.getItem(CFG.backupKey);
+      if (!raw) return null;
+      var b = JSON.parse(raw);
+      if (!b || typeof b.save !== 'string' || b.save.length < 10) return null;
+      return b;
+    } catch (e) { return null; }
+  }
+  function countBoughtUpgrades() {
+    try { var n = 0, U = G.Upgrades; for (var k in U) { if (U[k] && U[k].bought) n++; } return n; } catch (e) { return -1; }
+  }
+  function snapshotInfo() {
+    return { cookies: G.cookies, cookiesEarned: G.cookiesEarned, ach: G.AchievementsOwned, upg: countBoughtUpgrades(), bld: G.BuildingsOwned, name: G.bakeryName, goldenClicks: G.goldenClicks };
+  }
+
+  // Flush the game's real save to localStorage[Game.SaveTo], then copy those
+  // exact bytes into our own localStorage key.
+  function takeBackup(auto) {
+    G.WriteSave();
+    var bk = win.localStorage.getItem(G.SaveTo);
+    if (!bk || bk.length < 10) throw new Error('could not read the game save from localStorage.');
+    var meta = { at: Date.now(), len: bk.length, auto: !!auto, verified: win.localStorage.getItem(G.SaveTo) === bk, info: snapshotInfo(), save: bk };
+    win.localStorage.setItem(CFG.backupKey, JSON.stringify(meta));
+    return meta;
+  }
+
+  function restoreBackup() {
+    var b = readBackup();
+    if (!b) { toast('No backup found - click Save Backup first.', 'warn', 3200); return false; }
+    var ok = false;
+    try { ok = G.ImportSaveCode(b.save); }
+    catch (e) { toast('Restore failed: ' + errMsg(e), 'bad', 4500); return false; }
+    if (!ok) { toast('Restore failed - the game rejected the backup save.', 'bad', 4500); return false; }
+    var wrote = false;
+    try { win.localStorage.setItem(G.SaveTo, b.save); wrote = true; } catch (e2) { }
+    // CpS boost is a live menu multiplier, not part of the save: return it to x1
+    // so the restored save behaves exactly as it did when it was backed up.
+    if (state.cpsMult !== 1) {
+      state.cpsMult = 1;
+      saveSettings();
+      try { G.recalculateGains = 1; G.CalculateGains(); } catch (e3) { }
+    }
+    state.lastGoldenSpawn = nowReal();
+    state.goldenClaimed = 0;
+    state.goldenSpawned = 0;
+    var eq = false;
+    try { eq = win.localStorage.getItem(G.SaveTo) === b.save; } catch (e4) { }
+    state.restoreNote = (wrote && eq) ? 'Restored ' + clockStr(Date.now()) + ': localStorage save is byte-identical to the backup.' : 'Restored, but the localStorage check failed!';
+    toast(eq ? 'Backup restored - original progress is back.' : 'Restore wrote the save, but the byte check failed.', eq ? 'ok' : 'warn', 3800);
+    refreshUI();
+    return eq;
+  }
+
+  function unlockEverything() {
+    var auto = false;
+    try {
+      if (!readBackup()) { takeBackup(true); auto = true; }
+      G.RuinTheFun();
+      state.restoreNote = '';
+      var info = snapshotInfo();
+      toast('RuinTheFun applied: all upgrades + achievements, 1e30 cookies, max specials (' + info.upg + ' upgrades, ' + info.ach + ' achievements). ' + (auto ? 'Auto-backup taken first - ' : 'Existing backup kept - ') + 'Restore Backup to revert.', 'ok', 5200);
+      refreshUI();
+      return true;
+    } catch (e) { toast('Unlock Everything failed: ' + errMsg(e), 'bad', 4500); return false; }
+  }
+
+  /* ========================================================================
+   *  2. UI  (same panel ids/UX as the other Game Hack Menu panels)
+   * ====================================================================== */
+  var ui = {};
+  function q(id) { return doc.getElementById(id); }
+
+  var CSS = [
+    '#glc-root{position:fixed;inset:0;pointer-events:none;z-index:2147483647;font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;color:#eef6ff;font-size:13px;line-height:1.35;-webkit-font-smoothing:antialiased;text-align:left}',
+    '#glc-root *{box-sizing:border-box}',
+    '#glc-panel{position:absolute;pointer-events:auto;top:42px;right:14px;width:304px;background:linear-gradient(180deg,rgba(10,24,16,.97),rgba(4,12,8,.98));border:1px solid rgba(140,255,58,.26);border-radius:14px;box-shadow:0 18px 48px rgba(0,0,0,.65),0 0 0 1px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.06);overflow:hidden;user-select:none;backdrop-filter:blur(8px)}',
+    '#glc-panel.glc-min{width:auto;min-width:226px}',
+    '#glc-panel.glc-min .glc-body{display:none}',
+    '#glc-panel.glc-min .glc-head{border-bottom:0}',
+    '.glc-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 11px 10px 13px;cursor:grab;background:linear-gradient(90deg,rgba(140,255,58,.24),rgba(127,231,255,.10) 60%,rgba(255,255,255,0) 100%);border-bottom:1px solid rgba(255,255,255,.08)}',
+    '.glc-head:active{cursor:grabbing}',
+    '.glc-title{display:flex;align-items:center;gap:8px;font-weight:800;letter-spacing:.7px;font-size:12.5px;text-transform:uppercase;white-space:nowrap}',
+    '.glc-dot{width:9px;height:9px;border-radius:50%;background:#8cff3a;box-shadow:0 0 10px #8cff3a;flex:none}',
+    '.glc-sub{font-weight:600;color:#9dbfa4;font-size:10px;letter-spacing:.5px}',
+    '.glc-minbtn{border:0;background:rgba(255,255,255,.09);color:#dfeefc;width:25px;height:25px;border-radius:7px;cursor:pointer;font-size:15px;line-height:1;display:flex;align-items:center;justify-content:center;padding:0;flex:none}',
+    '.glc-minbtn:hover{background:rgba(255,255,255,.18)}',
+    '.glc-body{padding:10px 11px 11px;display:flex;flex-direction:column;gap:9px;max-height:calc(100vh - 66px);overflow-y:auto}',
+    '.glc-sec{background:rgba(255,255,255,.045);border:1px solid rgba(140,255,58,.12);border-radius:11px;padding:9px 10px 10px;display:flex;flex-direction:column;gap:8px}',
+    '.glc-sec-title{font-size:10px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#96b89c;display:flex;justify-content:space-between;align-items:center}',
+    '.glc-row{display:flex;align-items:center;justify-content:space-between;gap:10px}',
+    '.glc-row2{display:flex;gap:6px}',
+    '.glc-row2 .glc-btn{flex:1;min-width:0}',
+    '.glc-row-label{font-weight:600;font-size:13px;color:#eef6ff}',
+    '.glc-row-label small{display:block;font-weight:500;font-size:10.5px;color:#93af98;margin-top:1px}',
+    '.glc-switch{appearance:none;-webkit-appearance:none;width:44px;height:25px;border-radius:999px;background:#26364d;position:relative;cursor:pointer;outline:none;border:1px solid rgba(255,255,255,.14);transition:background .15s;margin:0;flex:none}',
+    '.glc-switch::after{content:"";position:absolute;top:2px;left:2px;width:19px;height:19px;border-radius:50%;background:#cfdcec;transition:left .15s,background .15s}',
+    '.glc-switch:checked{background:#259c5a;border-color:rgba(140,255,58,.65)}',
+    '.glc-switch:checked::after{left:21px;background:#b6ff5c}',
+    '.glc-status{font-size:11px;color:#9fb6d1;min-height:14px;overflow-wrap:anywhere}',
+    '.glc-status.glc-ok{color:#8cff3a}.glc-status.glc-warn{color:#ffcf5c}.glc-status.glc-bad{color:#ff8a8a}',
+    '.glc-val{font-weight:800;font-size:13px;color:#7fe7ff;font-variant-numeric:tabular-nums}',
+    '.glc-range{width:100%;height:20px;margin:0;accent-color:#8cff3a;cursor:pointer}',
+    '.glc-chips{display:flex;gap:5px}',
+    '.glc-chips button{flex:1;border:1px solid rgba(127,231,255,.16);background:rgba(127,231,255,.07);color:#dff4ff;border-radius:7px;padding:5px 0;font-size:11px;font-weight:700;cursor:pointer;font-family:inherit}',
+    '.glc-chips button:hover{background:rgba(127,231,255,.2);border-color:rgba(127,231,255,.5)}',
+    '.glc-chips button.glc-on{background:rgba(140,255,58,.24);border-color:rgba(140,255,58,.65);color:#eaffd8}',
+    '.glc-btn{width:100%;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.065);color:#eef6ff;border-radius:9px;padding:8px 10px;font-size:12.5px;font-weight:700;cursor:pointer;font-family:inherit;text-align:center;transition:background .12s,border-color .12s}',
+    '.glc-btn:hover{background:rgba(255,255,255,.12)}',
+    '.glc-btn:disabled{opacity:.5;cursor:default}',
+    '.glc-btn.glc-primary{background:linear-gradient(90deg,rgba(140,255,58,.26),rgba(127,231,255,.20));border-color:rgba(140,255,58,.5)}',
+    '.glc-btn.glc-primary:hover{background:linear-gradient(90deg,rgba(140,255,58,.38),rgba(127,231,255,.3))}',
+    '.glc-input{flex:1;min-width:0;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.16);border-radius:8px;color:#eef6ff;padding:7px 8px;font-size:12px;font-family:inherit;outline:none}',
+    '.glc-input:focus{border-color:rgba(140,255,58,.6)}',
+    '.glc-input::placeholder{color:#7d94a8}',
+    '.glc-btn.glc-compact{padding:7px 8px}',
+    '.glc-foot{font-size:10.5px;color:#86a38c;text-align:center;min-height:14px}',
+    '.glc-toast{font-size:11px;font-weight:600;text-align:center;min-height:0;color:#7fe7ff}',
+    '.glc-toast.glc-ok{color:#8cff3a}.glc-toast.glc-warn{color:#ffcf5c}.glc-toast.glc-bad{color:#ff8a8a}'
+  ].join('\n');
+
+  var PANEL_HTML = [
+    '<div id="glc-panel">',
+    '  <div class="glc-head" id="glc-drag">',
+    '    <div class="glc-title"><span class="glc-dot"></span>' + CFG.gameName + ' <span class="glc-sub">cheat menu</span></div>',
+    '    <button type="button" class="glc-minbtn" id="glc-minbtn" title="Minimize">&#8211;</button>',
+    '  </div>',
+    '  <div class="glc-body">',
+    '    <div class="glc-sec">',
+    '      <div class="glc-sec-title">Golden Cookies</div>',
+    '      <div class="glc-row"><span class="glc-row-label">Auto Golden Cookies<small>claim any golden cookie + spawn one every 8 s</small></span><input type="checkbox" class="glc-switch" id="glc-god"></div>',
+    '      <div class="glc-status" id="glc-god-status"></div>',
+    '      <button type="button" class="glc-btn" id="glc-golden">Spawn Golden Cookie</button>',
+    '    </div>',
+    '    <div class="glc-sec">',
+    '      <div class="glc-sec-title">Time Warp <span style="font-weight:600;letter-spacing:0;text-transform:none;opacity:.8">game ticks</span></div>',
+    '      <div class="glc-row"><span class="glc-row-label">Game speed</span><span class="glc-val" id="glc-speed-val">1.00&times;</span></div>',
+    '      <input type="range" class="glc-range" id="glc-speed" min="0.25" max="3" step="0.05" value="1">',
+    '      <div class="glc-chips" id="glc-speed-chips"><button type="button" data-speed="0.5">0.5&times;</button><button type="button" data-speed="1">1&times;</button><button type="button" data-speed="2">2&times;</button><button type="button" data-speed="3">3&times;</button></div>',
+    '    </div>',
+    '    <div class="glc-sec">',
+    '      <div class="glc-sec-title">Cookies <span class="glc-val" id="glc-cps-val">&times;1 CpS</span></div>',
+    '      <div class="glc-row2"><button type="button" class="glc-btn glc-compact" id="glc-add-1m">+1 Million</button><button type="button" class="glc-btn glc-compact" id="glc-add-1b">+1 Billion</button></div>',
+    '      <div class="glc-row2"><input type="text" class="glc-input" id="glc-add-custom-val" inputmode="decimal" placeholder="custom amount" autocomplete="off" spellcheck="false"><button type="button" class="glc-btn glc-compact" id="glc-add-custom" style="flex:0 0 70px">Add</button></div>',
+    '      <div class="glc-chips" id="glc-cps-chips"><button type="button" data-cps="1">&times;1 normal</button><button type="button" data-cps="10">&times;10 CpS</button><button type="button" data-cps="100">&times;100 CpS</button></div>',
+    '    </div>',
+    '    <div class="glc-sec">',
+    '      <div class="glc-sec-title">Click Power</div>',
+    '      <div class="glc-row"><span class="glc-row-label">Mega Click &times;100<small>each big-cookie click earns 100&times; its value</small></span><input type="checkbox" class="glc-switch" id="glc-click"></div>',
+    '      <div class="glc-status" id="glc-click-status"></div>',
+    '    </div>',
+    '    <div class="glc-sec">',
+    '      <div class="glc-sec-title">Save &amp; Progress</div>',
+    '      <div class="glc-row2"><button type="button" class="glc-btn glc-primary glc-compact" id="glc-backup">Save Backup</button><button type="button" class="glc-btn glc-compact" id="glc-restore">Restore Backup</button></div>',
+    '      <button type="button" class="glc-btn" id="glc-unlock">Unlock Everything (RuinTheFun)</button>',
+    '      <div class="glc-status" id="glc-save-status"></div>',
+    '      <button type="button" class="glc-btn" id="glc-reload">Reload Page (vanilla)</button>',
+    '    </div>',
+    '    <div class="glc-toast" id="glc-toast"></div>',
+    '    <div class="glc-foot" id="glc-foot">initialising...</div>',
+    '  </div>',
+    '</div>'
+  ].join('\n');
+
+  function buildUI() {
+    if (q('glc-root')) return;
+    var style = doc.createElement('style'); style.id = 'glc-style'; style.textContent = CSS;
+    (doc.head || doc.documentElement).appendChild(style);
+    var root = doc.createElement('div'); root.id = 'glc-root'; root.innerHTML = PANEL_HTML;
+    (doc.body || doc.documentElement).appendChild(root);
+    ui.root = root;
+    ui.panel = q('glc-panel'); ui.god = q('glc-god'); ui.godStatus = q('glc-god-status');
+    ui.speed = q('glc-speed'); ui.speedVal = q('glc-speed-val');
+    ui.click = q('glc-click'); ui.clickStatus = q('glc-click-status');
+    ui.saveStatus = q('glc-save-status');
+    ui.toast = q('glc-toast'); ui.foot = q('glc-foot'); ui.minbtn = q('glc-minbtn');
+
+    ui.god.checked = !!state.god;
+    ui.speed.value = String(state.speed);
+    ui.click.checked = !!state.megaClick;
+
+    ui.god.addEventListener('change', function () {
+      state.god = !!ui.god.checked;
+      if (state.god) state.lastGoldenSpawn = 0; // spawn promptly when switched on
+      saveSettings(); refreshUI(); ui.god.blur();
+      if (state.god) toast('Auto Golden Cookies ON - claiming goldens and spawning one every 8 s.', 'ok', 2800);
+      else toast('Auto Golden Cookies OFF - golden cookies now wait for your click.', 'warn', 2800);
+    });
+    ui.speed.addEventListener('input', function () { setSpeed(parseFloat(ui.speed.value)); });
+    ui.speed.addEventListener('change', function () { ui.speed.blur(); });
+    Array.prototype.forEach.call(root.querySelectorAll('#glc-speed-chips button'), function (b) {
+      b.addEventListener('click', function () { setSpeed(parseFloat(b.getAttribute('data-speed'))); b.blur(); });
+    });
+    Array.prototype.forEach.call(root.querySelectorAll('#glc-cps-chips button'), function (b) {
+      b.addEventListener('click', function () { setCpsMult(parseInt(b.getAttribute('data-cps'), 10)); b.blur(); });
+    });
+    ui.click.addEventListener('change', function () {
+      state.megaClick = !!ui.click.checked;
+      state.megaClickErr = '';
+      saveSettings(); refreshUI(); ui.click.blur();
+      if (state.megaClick) toast('Mega Click ON - each big-cookie click earns ' + MEGA_MULT + 'x (' + fmtNum((G.computedMouseCps || 1) * MEGA_MULT) + ' per click).', 'ok', 2800);
+      else toast('Mega Click OFF - normal clicks.', 'warn', 2400);
+    });
+    q('glc-golden').addEventListener('click', function (e) { spawnGolden(); e.currentTarget.blur(); });
+    q('glc-add-1m').addEventListener('click', function (e) { addCookies(1e6, '1,000,000'); e.currentTarget.blur(); });
+    q('glc-add-1b').addEventListener('click', function (e) { addCookies(1e9, '1,000,000,000'); e.currentTarget.blur(); });
+    function addCustom() {
+      var raw = String(q('glc-add-custom-val').value || '').replace(/[,_\s]/g, '');
+      var n = Number(raw);
+      if (!raw || !isFinite(n) || n <= 0) { toast('Type a positive number first (e.g. 5000000000).', 'warn', 3000); return; }
+      if (addCookies(n, fmtNum(n))) q('glc-add-custom-val').value = '';
+    }
+    q('glc-add-custom').addEventListener('click', function (e) { addCustom(); e.currentTarget.blur(); });
+    q('glc-add-custom-val').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); addCustom(); e.currentTarget.blur(); } });
+    q('glc-backup').addEventListener('click', function (e) {
+      e.currentTarget.blur();
+      try {
+        var m = takeBackup(false);
+        state.restoreNote = '';
+        toast('Backup saved: ' + fmtNum(m.len) + ' save chars, ' + fmtNum(m.info.cookies) + ' cookies, ' + m.info.upg + ' upgrades, ' + m.info.ach + ' achievements.', 'ok', 3400);
+        refreshUI();
+      } catch (eB) { toast('Backup failed: ' + errMsg(eB), 'bad', 4500); }
+    });
+    q('glc-restore').addEventListener('click', function (e) { restoreBackup(); e.currentTarget.blur(); });
+    q('glc-unlock').addEventListener('click', function (e) { unlockEverything(); e.currentTarget.blur(); });
+    q('glc-reload').addEventListener('click', function (e) {
+      e.currentTarget.blur();
+      toast('Reloading page - F5 comes back vanilla.', 'ok', 1500);
+      win.setTimeout(function () { try { win.location.reload(); } catch (eR) { win.location.href = win.location.href; } }, 120);
+    });
+    ui.minbtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var m = ui.panel.classList.toggle('glc-min');
+      ui.minbtn.innerHTML = m ? '+' : '&#8211;';
+      ui.minbtn.blur();
+    });
+    ['keydown', 'keyup', 'keypress'].forEach(function (t) {
+      root.addEventListener(t, function (e) { if (e.target && e.target.id === 'glc-speed') return; e.stopPropagation(); }, true);
+    });
+    // drag by header
+    var drag = null, head = q('glc-drag');
+    head.addEventListener('pointerdown', function (e) {
+      if (e.target && e.target.closest && e.target.closest('.glc-minbtn')) return;
+      var r = ui.panel.getBoundingClientRect();
+      drag = { dx: e.clientX - r.left, dy: e.clientY - r.top, w: r.width };
+      try { head.setPointerCapture(e.pointerId); } catch (er) { }
+      e.preventDefault();
+    });
+    head.addEventListener('pointermove', function (e) {
+      if (!drag) return;
+      var x = e.clientX - drag.dx, y = e.clientY - drag.dy;
+      var maxX = Math.max(0, win.innerWidth - 60), maxY = Math.max(0, win.innerHeight - 30);
+      x = Math.max(-drag.w + 80, Math.min(maxX, x));
+      y = Math.max(0, Math.min(maxY, y));
+      ui.panel.style.left = x + 'px'; ui.panel.style.top = y + 'px'; ui.panel.style.right = 'auto';
+    });
+    function endDrag() { drag = null; }
+    head.addEventListener('pointerup', endDrag);
+    head.addEventListener('pointercancel', endDrag);
+  }
+
+  /* ---------------- status + refresh ---------------- */
+  function goldenStatus() {
+    if (!state.god) return { text: 'Off - golden cookies stay on screen until you click them.', cls: '' };
+    var t = 'ACTIVE - claims golden cookies and spawns one every 8 s (claimed ' + state.goldenClaimed + ', auto-spawned ' + state.goldenSpawned + ').';
+    if (state.goldenErr) { t += ' Last error: ' + state.goldenErr; return { text: t, cls: 'glc-bad' }; }
+    return { text: t, cls: 'glc-ok' };
+  }
+  function clickStatus() {
+    var per = fmtNum((typeof G.computedMouseCps === 'number' ? G.computedMouseCps : 1) * (state.megaClick ? MEGA_MULT : 1));
+    if (state.megaClickErr) return { text: 'Error while boosting a click: ' + state.megaClickErr, cls: 'glc-bad' };
+    if (!state.megaClick) return { text: 'Off - normal clicks (' + per + ' per click).', cls: '' };
+    return { text: 'ACTIVE - each click earns ' + per + ' cookies (x' + MEGA_MULT + '). Clicks boosted: ' + state.megaClicks + '.', cls: 'glc-ok' };
+  }
+  function saveStatus() {
+    var b = readBackup();
+    var s;
+    if (!b) s = 'No backup yet - Save Backup snapshots your real save before cheats.';
+    else {
+      var info = b.info || {};
+      s = (b.auto ? 'Auto-backup ' : 'Backup ') + clockStr(b.at) + ' - ' + fmtNum(b.len) + ' chars, ' + fmtNum(info.cookies) + ' cookies, ' + (info.upg != null ? info.upg : '?') + ' upgrades, ' + (info.ach != null ? info.ach : '?') + ' achievements.';
+      if (state.restoreNote) s = state.restoreNote + ' ' + s;
+    }
+    return s;
+  }
+  function refreshUI() {
+    if (!ui.root) return;
+    var st = { text: '', cls: '' };
+    try { st = goldenStatus(); } catch (e) { st = { text: 'status error: ' + errMsg(e), cls: 'glc-bad' }; }
+    if (ui.godStatus.textContent !== st.text) ui.godStatus.textContent = st.text;
+    var scls = 'glc-status ' + (st.cls || '');
+    if (ui.godStatus.className !== scls) ui.godStatus.className = scls;
+    if (doc.activeElement !== ui.god) ui.god.checked = !!state.god;
+
+    var sv = state.speed.toFixed(2) + '\u00d7';
+    if (ui.speedVal.textContent !== sv) ui.speedVal.textContent = sv;
+    if (doc.activeElement !== ui.speed && parseFloat(ui.speed.value) !== state.speed) ui.speed.value = String(state.speed);
+    Array.prototype.forEach.call(ui.root.querySelectorAll('#glc-speed-chips button'), function (b) {
+      var on = Math.abs(parseFloat(b.getAttribute('data-speed')) - state.speed) < 0.001;
+      if (b.classList.contains('glc-on') !== on) b.classList.toggle('glc-on', on);
+    });
+    var cpsLabel = '\u00d7' + state.cpsMult + ' CpS';
+    var cpsVal = q('glc-cps-val'); if (cpsVal && cpsVal.textContent !== cpsLabel) cpsVal.textContent = cpsLabel;
+    Array.prototype.forEach.call(ui.root.querySelectorAll('#glc-cps-chips button'), function (b) {
+      var on = parseInt(b.getAttribute('data-cps'), 10) === state.cpsMult;
+      if (b.classList.contains('glc-on') !== on) b.classList.toggle('glc-on', on);
+    });
+
+    if (doc.activeElement !== ui.click) ui.click.checked = !!state.megaClick;
+    var cst = { text: '', cls: '' };
+    try { cst = clickStatus(); } catch (eC) { cst = { text: 'status error: ' + errMsg(eC), cls: 'glc-bad' }; }
+    if (ui.clickStatus.textContent !== cst.text) ui.clickStatus.textContent = cst.text;
+    var ccls = 'glc-status ' + (cst.cls || '');
+    if (ui.clickStatus.className !== ccls) ui.clickStatus.className = ccls;
+
+    var sst = '';
+    try { sst = saveStatus(); } catch (eS) { sst = 'save status error: ' + errMsg(eS); }
+    if (ui.saveStatus.textContent !== sst) ui.saveStatus.textContent = sst;
+
+    var boostNote = state.cpsMult !== 1 ? ' (x' + state.cpsMult + ' boost)' : '';
+    var foot = 'speed ' + sv + ' \u00b7 ' + fmtNum(G.cookies) + ' cookies \u00b7 ' + fmtNum(G.cookiesPs) + ' CpS' + boostNote + ' \u00b7 F5 = vanilla';
+    if (ui.foot.textContent !== foot) ui.foot.textContent = foot;
+
+    if (state.toast && nowReal() > state.toastUntil) state.toast = '';
+    var tm = state.toast || '';
+    if (ui.toast.textContent !== tm) ui.toast.textContent = tm;
+    var tcls = 'glc-toast ' + (state.toastType ? 'glc-' + state.toastType : '');
+    if (ui.toast.className !== tcls) ui.toast.className = tcls;
+  }
+
+  function tick() {
+    try { goldenTick(); } catch (e) { }
+    refreshUI();
+  }
+
+  win.__GLC = state;
+  state._diag = {
+    tick: tick, refreshUI: refreshUI, toast: toast, goldenTick: goldenTick, spawnGolden: spawnGolden,
+    addCookies: addCookies, setCpsMult: setCpsMult, setSpeed: setSpeed, takeBackup: takeBackup,
+    restoreBackup: restoreBackup, unlockEverything: unlockEverything, readBackup: readBackup,
+    CFG: CFG, realNow: nowReal
+  };
+
+  try { installHooks(); state.installed = true; } catch (e7) { console.error('[GLC] hook install failed', e7); }
+  try { buildUI(); } catch (e8) { console.error('[GLC] panel build failed', e8); }
+  refreshUI();
+  win.setInterval(tick, 100);
+  tick();
+})();
+
+};var t=0;function ready(){try{return !!(window.Game && window.Game.ready && typeof window.Game.Loop === "function" && typeof window.Game.Logic === "function" && document.getElementById("bigCookie"));}catch(e){return false;}}var iv=setInterval(function(){t++;if(ready()){clearInterval(iv);try{code();}catch(e){console.error("[GLC] autostart failed",e);}}else if(t>400){clearInterval(iv);}},250);})();
+</script>
+</body>
+</html>

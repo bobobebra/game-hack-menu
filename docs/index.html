@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Game Hack Menu</title>
+  <meta name="description" content="Twenty browser games. Each one opens here with its cheat menu already loaded.">
+  <meta name="theme-color" content="#2439E0">
+  <meta property="og:title" content="Game Hack Menu">
+  <meta property="og:description" content="Twenty browser games. Each one opens here with its cheat menu already loaded.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#game-index">Skip to game list</a>
+
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="icon-play" viewBox="0 0 24 24">
+      <path d="M7.5 4.7v14.6L19.5 12z" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-arrow-left" viewBox="0 0 24 24">
+      <path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-reload" viewBox="0 0 24 24">
+      <path d="M20 11a8 8 0 1 0-2.35 6.1M20 5v6h-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-expand" viewBox="0 0 24 24">
+      <path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <main class="gallery" id="gallery">
+    <header class="hero" id="top">
+      <div class="hero-top">
+        <svg class="token-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="29" fill="#FFD044" stroke="#14162E" stroke-width="4"/>
+          <circle cx="32" cy="32" r="21" fill="none" stroke="#14162E" stroke-width="2.5" stroke-dasharray="3 5" opacity=".42"/>
+          <path d="M32 14l4.6 13.4L50 32l-13.4 4.6L32 50l-4.6-13.4L14 32l13.4-4.6z" fill="#14162E"/>
+          <circle cx="32" cy="32" r="3.6" fill="#FFD044"/>
+        </svg>
+        <div class="hero-badge" aria-hidden="true">
+          <strong>20</strong>
+          <span>games</span>
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <h1><span>Game Hack</span><span>Menu</span></h1>
+        <p class="hero-lede">Twenty browser games. Each one opens here with its cheat menu already loaded.</p>
+      </div>
+
+      <aside class="preview" aria-label="Selected game">
+        <div class="cabinet">
+          <div class="cabinet-art art">
+            <div class="art-fallback" id="preview-fallback" data-tone="tangerine" data-pattern="stripes" data-len="2" aria-hidden="true">
+              <span class="art-mono" id="preview-mono">SR</span>
+            </div>
+            <img class="art-img" id="preview-img" src="thumbs/snow-rider-3d.png" alt="Snow Rider 3D preview" decoding="async" width="640" height="360">
+            <span class="cat-pill" id="preview-cat" data-tone="tangerine">Arcade</span>
+          </div>
+          <div class="cabinet-info">
+            <h2 class="cabinet-title" id="preview-title">Snow Rider 3D</h2>
+            <ul class="tag-list" id="preview-tags">
+              <li class="tag">God mode</li>
+              <li class="tag">Time warp</li>
+              <li class="tag">Save editor</li>
+            </ul>
+            <a class="play-btn" id="preview-play" href="#/play/snow-rider-3d">
+              <svg class="icon" aria-hidden="true"><use href="#icon-play"></use></svg>
+              <span id="preview-play-label">Play Snow Rider 3D</span>
+            </a>
+          </div>
+        </div>
+      </aside>
+
+      <p class="hero-foot">Cheat panels are bundled with each game. Nothing to install.</p>
+    </header>
+
+    <section class="catalog" id="game-index" aria-labelledby="index-title">
+      <header class="catalog-head">
+        <div class="catalog-title-row">
+          <h2 id="index-title">Game index</h2>
+          <p class="catalog-count" id="result-count" role="status" aria-live="polite">Showing all 20 games</p>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="Filter games by category"></div>
+      </header>
+
+      <ul class="game-list" id="game-list" aria-label="Games"></ul>
+
+      <noscript>
+        <p class="noscript-note">The game list needs JavaScript. You can still open any game directly at <code>play/&lt;slug&gt;/index.html</code>.</p>
+      </noscript>
+
+      <footer class="catalog-foot">
+        <p>Every game opens with its cheat panel in place. Nothing to install.</p>
+        <a class="top-link" href="#top">Back to top</a>
+      </footer>
+    </section>
+  </main>
+
+  <section class="player" id="player" aria-labelledby="player-title" hidden>
+    <header class="player-bar">
+      <a class="bar-btn bar-back" id="player-back" href="#/">
+        <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"></use></svg>
+        <span class="bar-label bar-label--full">Back to all games</span>
+        <span class="bar-label bar-label--short">All games</span>
+      </a>
+      <div class="player-heading">
+        <h2 class="player-title" id="player-title" tabindex="-1">Game</h2>
+      </div>
+      <div class="bar-actions">
+        <button type="button" class="bar-btn" id="reload-btn" aria-label="Reload game">
+          <svg class="icon" aria-hidden="true"><use href="#icon-reload"></use></svg>
+          <span class="bar-btn__label">Reload</span>
+        </button>
+        <button type="button" class="bar-btn" id="fullscreen-btn" aria-label="Fullscreen" aria-pressed="false">
+          <svg class="icon" aria-hidden="true"><use href="#icon-expand"></use></svg>
+          <span class="bar-btn__label">Fullscreen</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="player-stage" id="player-stage">
+      <div class="stage-status" id="stage-status" hidden>
+        <div class="status-card">
+          <div class="status-art art" aria-hidden="true">
+            <div class="art-fallback" id="status-fallback" data-tone="tangerine" data-pattern="stripes" data-len="2">
+              <span class="art-mono" id="status-mono">SR</span>
+            </div>
+            <span class="status-loader" aria-hidden="true"></span>
+          </div>
+          <div class="status-copy" aria-live="polite">
+            <p class="status-title" id="status-title"></p>
+            <p class="status-detail" id="status-detail"></p>
+          </div>
+          <div class="status-actions" id="status-actions" hidden>
+            <button type="button" class="status-btn status-btn--primary" id="retry-btn">Reload</button>
+            <a class="status-btn" id="status-back" href="#/">Back to all games</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
