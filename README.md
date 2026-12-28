@@ -21,6 +21,7 @@ Paste-in cheat menus for browser games. No extensions, no installs — run them 
 | Friday Night Funkin' | [`friday-night-funkin/`](friday-night-funkin/) | [`README.md`](friday-night-funkin/README.md) |
 | Stickman Hook | [`stickman-hook/`](stickman-hook/) | [`README.md`](stickman-hook/README.md) |
 | Paper.io 2 | [`paper-io-2/`](paper-io-2/) | [`README.md`](paper-io-2/README.md) |
+| Retro Bowl | [`retro-bowl/`](retro-bowl/) | [`README.md`](retro-bowl/README.md) |
 
 ## Option 1 — Chrome DevTools
 
@@ -378,6 +379,26 @@ fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/paper-io-
 
 ```text
 javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/paper-io-2/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+## Retro Bowl
+
+Open Retro Bowl on Poki:
+
+<https://poki.com/en/g/retro-bowl>
+
+> Retro Bowl runs in a cross-origin `*.gdn.poki.com` frame, so paste the snippet INSIDE the game frame: dismiss any privacy dialog, open DevTools → Console, pick the `*.gdn.poki.com` `index.html` frame in the context dropdown, and paste the Console loader below. Pasting on the poki.com top page only shows an alert with these instructions. The menu installs in place (no page reload) using the game's own local save: **Infinite Credits** main switch (credits topped up at 999,999), **Set / +100,000 credits**, **Time Warp** game speed 0.5×–3×, **Fan Rating 100%** and **Reload Page**. Press **F5** for vanilla.
+
+**DevTools Console**
+
+```js
+fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/retro-bowl/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+**Address bar**
+
+```text
+javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/retro-bowl/cheat-menu.js').then(r=>r.text()).then(eval)
 ```
 
 ---
