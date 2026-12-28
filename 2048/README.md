@@ -1,6 +1,6 @@
 # 2048 Cheat Menu
 
-The 2048 hack menu, packed into one paste-in script. A small floating panel gives you God Mode with game-over rescue, unlimited undo, a score editor, a 2048 tile button and an animation speed slider without installing anything.
+The 2048 hack menu, packed into one paste-in script. A small floating panel gives you God Mode with game-over rescue, a 30-move undo history, a score editor, a 2048 tile button and an animation speed slider without installing anything.
 
 `No extension` · `Chrome DevTools` · `Address bar javascript:` · `Single-file menu`
 
@@ -71,7 +71,7 @@ One click sets the live run score to **999,999** and writes the same value as yo
 
 Turns your highest tile into a **2048** tile in one click (rendered in its gold 2048 style and saved).
 
-- The "You win!" banner still fires the normal way — by making a 2048 merge in play.
+- This button does **not** trigger the "You win!" banner by itself: the game only sets `won` on a merge that creates 2048, so merge two 1024 tiles in play to see it the normal way.
 
 ### 🔄 New Game (keep cheats)
 

@@ -1,6 +1,6 @@
 # Geometry Dash Lite Hack Menu
 
-The Geometry-Light hack menu, packed into one paste-in script. A small floating panel gives you God Mode, a speed slider, and save tools without installing anything.
+The Geometry Dash Lite hack menu, packed into one paste-in script. A small floating panel gives you God Mode, a speed slider, and save tools without installing anything.
 
 **At a glance:** No extension · Chrome DevTools · Address bar `javascript:` · Single-file menu · Game folder `geometry-dash-lite/`
 
