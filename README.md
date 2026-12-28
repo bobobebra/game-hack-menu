@@ -17,6 +17,7 @@ Paste-in cheat menus for browser games. No extensions, no installs — run them 
 | Fireboy and Watergirl | [`fireboy-and-watergirl/`](fireboy-and-watergirl/) | [`README.md`](fireboy-and-watergirl/README.md) |
 | Slither.io | [`slither-io/`](slither-io/) | [`README.md`](slither-io/README.md) |
 | Agar.io | [`agar-io/`](agar-io/) | [`README.md`](agar-io/README.md) |
+| Cookie Clicker | [`cookie-clicker/`](cookie-clicker/) | [`README.md`](cookie-clicker/README.md) |
 
 ## Option 1 — Chrome DevTools
 
@@ -296,6 +297,26 @@ fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/agar-io/c
 
 ```text
 javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/agar-io/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+## Cookie Clicker
+
+Open the official Cookie Clicker page directly (top-level page, no game iframe):
+
+<https://orteil.dashnet.org/cookieclicker/>
+
+> **Single-player local save.** Dismiss the Google consent layer if it covers the page, choose **English** if the language list appears (the page reloads once), and wait for the big cookie. Press F12, open the Console tab and paste the Console loader below. The panel appears top-right: Auto Golden Cookies (main switch), Spawn Golden Cookie, Time Warp 0.25×–3×, Add Cookies, CpS boost, Mega Click ×100, Save Backup / Restore Backup, Unlock Everything (RuinTheFun) and Reload Page. Press **F5** for vanilla.
+
+**DevTools Console**
+
+```js
+fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/cookie-clicker/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+**Address bar**
+
+```text
+javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/cookie-clicker/cheat-menu.js').then(r=>r.text()).then(eval)
 ```
 
 ---
