@@ -19,6 +19,7 @@ Paste-in cheat menus for browser games. No extensions, no installs — run them 
 | Agar.io | [`agar-io/`](agar-io/) | [`README.md`](agar-io/README.md) |
 | Cookie Clicker | [`cookie-clicker/`](cookie-clicker/) | [`README.md`](cookie-clicker/README.md) |
 | Friday Night Funkin' | [`friday-night-funkin/`](friday-night-funkin/) | [`README.md`](friday-night-funkin/README.md) |
+| Stickman Hook | [`stickman-hook/`](stickman-hook/) | [`README.md`](stickman-hook/README.md) |
 
 ## Option 1 — Chrome DevTools
 
@@ -336,6 +337,26 @@ fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/friday-ni
 
 ```text
 javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/friday-night-funkin/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+## Stickman Hook
+
+Open Stickman Hook on Poki:
+
+<https://poki.com/en/g/stickman-hook>
+
+> Stickman Hook runs in a cross-origin `*.gdn.poki.com` frame, so paste the snippet INSIDE the game frame: dismiss any privacy dialog, open DevTools → Console, pick the `*.gdn.poki.com` `index.html` frame in the context dropdown, and paste the Console loader below. Pasting on the poki.com top page only shows an alert with these instructions. The loader restarts the game in a self-contained same-origin copy (Poki ad SDK replaced by a tiny stub, so no ad breaks) with the panel attached. Panel features: God Mode (auto-rescue hook when you fall), Time Warp game speed 0.5×–3×, Level Select, Complete Level, Unlock All Skins and Reload Page. Press **F5** on the Poki page (or click **Reload Page**) for vanilla.
+
+**DevTools Console**
+
+```js
+fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/stickman-hook/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+**Address bar**
+
+```text
+javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/stickman-hook/cheat-menu.js').then(r=>r.text()).then(eval)
 ```
 
 ---
