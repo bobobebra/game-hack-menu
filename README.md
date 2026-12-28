@@ -18,6 +18,7 @@ Paste-in cheat menus for browser games. No extensions, no installs — run them 
 | Slither.io | [`slither-io/`](slither-io/) | [`README.md`](slither-io/README.md) |
 | Agar.io | [`agar-io/`](agar-io/) | [`README.md`](agar-io/README.md) |
 | Cookie Clicker | [`cookie-clicker/`](cookie-clicker/) | [`README.md`](cookie-clicker/README.md) |
+| Friday Night Funkin' | [`friday-night-funkin/`](friday-night-funkin/) | [`README.md`](friday-night-funkin/README.md) |
 
 ## Option 1 — Chrome DevTools
 
@@ -317,6 +318,24 @@ fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/cookie-cl
 
 ```text
 javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/cookie-clicker/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+## Friday Night Funkin'
+
+Open the Newgrounds HTML5 game first: <https://www.newgrounds.com/portal/view/770371> — the game runs in a cross-origin frame, so either open the `uploads.ungrounded.net` game frame URL directly or pick that frame in the DevTools Console context dropdown before pasting.
+
+> **Single-player local cheats.** The loader fetches the page and `Funkin.js`, exposes the game's classes and reboots the game once with the panel attached. Wait for the **TOUCH HERE TO PLAY!** splash, then click the game once. Panel features: God Mode (health guard), Time Warp music speed 0.5×–3×, Auto Play (Bot Play), Set Score / +100,000, Complete Song and Reload Page. Press **F5** for vanilla.
+
+**DevTools Console**
+
+```js
+fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/friday-night-funkin/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+**Address bar**
+
+```text
+javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/friday-night-funkin/cheat-menu.js').then(r=>r.text()).then(eval)
 ```
 
 ---
