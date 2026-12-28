@@ -22,6 +22,7 @@ Paste-in cheat menus for browser games. No extensions, no installs — run them 
 | Stickman Hook | [`stickman-hook/`](stickman-hook/) | [`README.md`](stickman-hook/README.md) |
 | Paper.io 2 | [`paper-io-2/`](paper-io-2/) | [`README.md`](paper-io-2/README.md) |
 | Retro Bowl | [`retro-bowl/`](retro-bowl/) | [`README.md`](retro-bowl/README.md) |
+| Basketball Stars | [`basketball-stars/`](basketball-stars/) | [`README.md`](basketball-stars/README.md) |
 
 ## Option 1 — Chrome DevTools
 
@@ -399,6 +400,26 @@ fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/retro-bow
 
 ```text
 javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/retro-bowl/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+## Basketball Stars
+
+Open Basketball Stars on Poki:
+
+<https://poki.com/en/g/basketball-stars>
+
+> Basketball Stars runs in a cross-origin `*.gdn.poki.com` frame, so paste the snippet INSIDE that game frame: dismiss the privacy dialog with **AGREE**, open DevTools → Console, pick the `*.gdn.poki.com` `index.html` frame (title "Basketball Legends") in the context dropdown, and paste the Console loader below. Pasting on the poki.com top page only shows an alert with these instructions. The loader rewrites the frame in place (Poki blocks blob-URL navigation) with the panel attached. Browser build is local (1P vs CPU / local 2P), not online multiplayer; score/speed/clock edits are current-match, in-memory only. Panel features: **Helper Mode** (local match helper), **Game Speed 0.5×–3×**, **Freeze clock**, **P1/P2 +1/+2/+3 score and reset**, **Backup/Restore** local save keys and **Reload Game**. Press **F5** on the portal for vanilla.
+
+**DevTools Console**
+
+```js
+fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/basketball-stars/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+**Address bar**
+
+```text
+javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/basketball-stars/cheat-menu.js').then(r=>r.text()).then(eval)
 ```
 
 ---
