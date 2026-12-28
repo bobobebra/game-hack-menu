@@ -20,6 +20,7 @@ Paste-in cheat menus for browser games. No extensions, no installs — run them 
 | Cookie Clicker | [`cookie-clicker/`](cookie-clicker/) | [`README.md`](cookie-clicker/README.md) |
 | Friday Night Funkin' | [`friday-night-funkin/`](friday-night-funkin/) | [`README.md`](friday-night-funkin/README.md) |
 | Stickman Hook | [`stickman-hook/`](stickman-hook/) | [`README.md`](stickman-hook/README.md) |
+| Paper.io 2 | [`paper-io-2/`](paper-io-2/) | [`README.md`](paper-io-2/README.md) |
 
 ## Option 1 — Chrome DevTools
 
@@ -357,6 +358,26 @@ fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/stickman-
 
 ```text
 javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/stickman-hook/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+## Paper.io 2
+
+Open Paper.io 2 on CrazyGames:
+
+<https://www.crazygames.com/game/paper-io-2>
+
+> Paper.io 2 runs in a cross-origin `paper-io-2.game-files.crazygames.com` frame, so paste the snippet INSIDE that game frame: open DevTools → Console, pick the `paper-io-2.game-files.crazygames.com` `index.html` frame in the context dropdown, and paste the Console loader below. Pasting on the portal page only shows an alert with these instructions. The game frame reloads in place with the panel attached. Panel features: **Local Helper Mode** (local-only helper; online game, server decides territory/scores), **Camera Zoom 0.5×–3×** (local camera FOV), **Hide HUD**, **Reset View** and **Reload Game**. Press **F5** on the portal for vanilla.
+
+**DevTools Console**
+
+```js
+fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/paper-io-2/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+**Address bar**
+
+```text
+javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/paper-io-2/cheat-menu.js').then(r=>r.text()).then(eval)
 ```
 
 ---
