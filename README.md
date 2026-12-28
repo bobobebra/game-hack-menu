@@ -23,6 +23,7 @@ Paste-in cheat menus for browser games. No extensions, no installs — run them 
 | Paper.io 2 | [`paper-io-2/`](paper-io-2/) | [`README.md`](paper-io-2/README.md) |
 | Retro Bowl | [`retro-bowl/`](retro-bowl/) | [`README.md`](retro-bowl/README.md) |
 | Basketball Stars | [`basketball-stars/`](basketball-stars/) | [`README.md`](basketball-stars/README.md) |
+| Little Alchemy 2 | [`little-alchemy-2/`](little-alchemy-2/) | [`README.md`](little-alchemy-2/README.md) |
 
 ## Option 1 — Chrome DevTools
 
@@ -420,6 +421,26 @@ fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/basketbal
 
 ```text
 javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/basketball-stars/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+## Little Alchemy 2
+
+Open Little Alchemy 2 on the official site:
+
+<https://littlealchemy2.com/>
+
+> This is a top-level page (no game iframe): open DevTools → Console, paste the Console loader below on `https://littlealchemy2.com/` itself, and press Enter. Pasting elsewhere shows an alert. If you paste on the title screen, click **PLAY** and the panel attaches when the game data loads. Panel features: **Unlock All Elements** main switch (unlocks all 719 discoverable elements in the game's own encyclopedia/history; OFF restores your own history), **Time Warp** animation speed 0.5×–3× (CSS animations/transitions), **Recipe Lookup** (read-only hint: type an element name to see its ingredients) and **Reload Page**. It edits the game's local save history; press **F5** for vanilla.
+
+**DevTools Console**
+
+```js
+fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/little-alchemy-2/cheat-menu.js').then(r=>r.text()).then(eval)
+```
+
+**Address bar**
+
+```text
+javascript:fetch('https://raw.githubusercontent.com/bobobebra/game-hack-menu/main/little-alchemy-2/cheat-menu.js').then(r=>r.text()).then(eval)
 ```
 
 ---
